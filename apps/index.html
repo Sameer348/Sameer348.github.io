@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="en" class="no-js">
+<html lang="en">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
@@ -7,27 +7,25 @@
 <meta name="description" content="Professional portfolio of Sameer Tahir, a Flutter &amp; iOS developer building mobile apps, games, utilities and open-source projects.">
 <meta name="author" content="Sameer Tahir">
 <link rel="canonical" href="https://sameer348.github.io/apps/">
-<meta name="theme-color" content="#07080b">
-<meta name="color-scheme" content="dark">
+<meta name="theme-color" content="#f6f3ec">
+<meta name="color-scheme" content="light">
 
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://sameer348.github.io/apps/">
 <meta property="og:title" content="Sameer Tahir — Flutter &amp; iOS App Developer">
-<meta property="og:description" content="Building polished mobile experiences people love to use. 5 apps on the App Store, plus open-source projects on GitHub.">
+<meta property="og:description" content="I build mobile apps, games and useful little products. Five apps on the App Store, a few more on GitHub.">
 <meta property="og:image" content="https://sameer348.github.io/apps/og.jpg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="Sameer Tahir, Flutter &amp; iOS App Developer, with icons of his five App Store apps">
+<meta property="og:image:alt" content="Sameer Tahir, Flutter &amp; iOS Developer, with the icons of his five App Store apps">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Sameer Tahir — Flutter &amp; iOS App Developer">
-<meta name="twitter:description" content="Building polished mobile experiences people love to use.">
+<meta name="twitter:description" content="I build mobile apps, games and useful little products.">
 <meta name="twitter:image" content="https://sameer348.github.io/apps/og.jpg">
 
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
-<link rel="preload" href="icons/fluffy_merge.webp" as="image">
 <link rel="stylesheet" href="styles.css">
-<script>document.documentElement.classList.remove('no-js')</script>
 
 <script type="application/ld+json">
 {
@@ -46,309 +44,261 @@
 </script>
 </head>
 <body>
-<!-- Reusable inline icons -->
-<svg width="0" height="0" style="position:absolute" aria-hidden="true">
-  <symbol id="i-github" viewBox="0 0 24 24"><path fill="currentColor" d="M12 .5a11.5 11.5 0 0 0-3.64 22.41c.58.1.79-.25.79-.56v-2c-3.2.7-3.88-1.37-3.88-1.37-.52-1.33-1.28-1.69-1.28-1.69-1.05-.71.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.77 2.7 1.26 3.36.96.1-.75.4-1.26.73-1.55-2.55-.29-5.24-1.28-5.24-5.69 0-1.26.45-2.29 1.19-3.1-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.17 1.18a11 11 0 0 1 5.77 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.59.23 2.76.11 3.05.74.81 1.19 1.84 1.19 3.1 0 4.42-2.7 5.4-5.26 5.68.41.36.78 1.06.78 2.14v3.17c0 .31.21.67.8.56A11.5 11.5 0 0 0 12 .5Z"/></symbol>
-  <symbol id="i-apple" viewBox="0 0 24 24"><path fill="currentColor" d="M16.37 12.62c-.02-2.33 1.9-3.45 1.99-3.5-1.08-1.59-2.77-1.8-3.37-1.83-1.43-.15-2.8.84-3.53.84-.73 0-1.85-.82-3.04-.8-1.56.03-3 .91-3.81 2.31-1.62 2.82-.41 6.99 1.17 9.28.77 1.12 1.69 2.38 2.9 2.33 1.16-.05 1.6-.75 3.01-.75 1.41 0 1.8.75 3.03.73 1.25-.02 2.04-1.14 2.81-2.27.88-1.3 1.25-2.56 1.27-2.62-.03-.01-2.42-.93-2.43-3.72ZM14.06 5.77c.64-.78 1.07-1.85.95-2.92-.92.04-2.04.61-2.7 1.39-.59.69-1.11 1.79-.97 2.84 1.03.08 2.07-.52 2.72-1.31Z"/></symbol>
-  <symbol id="i-linkedin" viewBox="0 0 24 24"><path fill="currentColor" d="M20.45 20.45h-3.56v-5.57c0-1.33-.02-3.04-1.85-3.04-1.85 0-2.14 1.45-2.14 2.94v5.67H9.35V9h3.41v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28ZM5.34 7.43a2.06 2.06 0 1 1 0-4.13 2.06 2.06 0 0 1 0 4.13ZM7.12 20.45H3.56V9h3.56v11.45ZM22.22 0H1.77C.79 0 0 .77 0 1.73v20.54C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.73V1.73C24 .77 23.2 0 22.22 0Z"/></symbol>
-  <symbol id="i-instagram" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="1.8" d="M7.5 2.75h9a4.75 4.75 0 0 1 4.75 4.75v9a4.75 4.75 0 0 1-4.75 4.75h-9A4.75 4.75 0 0 1 2.75 16.5v-9A4.75 4.75 0 0 1 7.5 2.75Z"/><circle cx="12" cy="12" r="4.1" fill="none" stroke="currentColor" stroke-width="1.8"/><circle cx="17.4" cy="6.6" r="1.15" fill="currentColor"/></symbol>
-  <symbol id="i-arrow" viewBox="0 0 16 16"><path fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" d="M3 8h10M9 4l4 4-4 4"/></symbol>
-  <symbol id="i-external" viewBox="0 0 16 16"><path fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" d="M5 11 11 5M6 5h5v5"/></symbol>
-</svg>
+<a class="skip" href="#main">Skip to content</a>
 
-<a class="skip-link" href="#main">Skip to content</a>
-
-<!-- ============ NAV ============ -->
-<header class="nav" id="nav">
-  <div class="container nav-inner">
-    <a class="brand" href="#top" aria-label="Sameer Tahir, back to top">
-      <span class="brand-mark" aria-hidden="true">ST</span>
-      <span>Sameer Tahir</span>
-    </a>
-    <button class="nav-toggle" type="button" aria-controls="nav-menu" aria-expanded="false" aria-label="Open menu"><span></span></button>
-    <nav class="nav-menu" id="nav-menu" aria-label="Primary">
-      <ul class="nav-links">
-        <li><a href="#work" data-nav>Work</a></li>
-        <li><a href="#open-source" data-nav>Open Source</a></li>
-        <li><a href="#about" data-nav>About</a></li>
-        <li><a href="#contact" data-nav>Contact</a></li>
-        <li><a class="btn btn-secondary btn-sm nav-cta" href="https://github.com/Sameer348" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#i-github"/></svg>GitHub</a></li>
-      </ul>
+<header class="site-header" id="top">
+  <div class="wrap header-row">
+    <a class="name" href="#top">Sameer Tahir</a>
+    <button class="menu-btn" type="button" aria-expanded="false" aria-controls="site-nav">Menu</button>
+    <nav class="site-nav" id="site-nav" aria-label="Primary">
+      <a href="#work">Work</a>
+      <a href="#open-source">Open Source</a>
+      <a href="#about">About</a>
+      <a href="#contact">Contact</a>
+      <a href="https://github.com/Sameer348" rel="noopener" target="_blank">GitHub <span aria-hidden="true">↗</span></a>
     </nav>
   </div>
 </header>
 
 <main id="main">
 
-  <!-- ============ HERO ============ -->
-  <section class="hero" id="top" aria-labelledby="hero-title">
-    <div class="hero-bg" aria-hidden="true"><div class="orb orb-1"></div><div class="orb orb-2"></div></div>
-    <div class="container hero-grid">
-      <div>
-        <div class="hero-meta reveal">
-          <span class="status"><span class="status-dot" aria-hidden="true"></span>Sameer Tahir · Haripur, Pakistan</span>
-        </div>
-        <h1 id="hero-title" class="reveal d1">Building polished mobile experiences <span class="soft">people love to use.</span></h1>
-        <p class="hero-lede reveal d2">I'm a <strong>Flutter &amp; iOS app developer</strong>. I design and ship mobile apps, games and utilities with Flutter, Dart and Swift, from the first prototype to the App Store.</p>
-        <div class="hero-actions reveal d3">
-          <a class="btn btn-primary" href="#work">View my apps <svg class="arrow" aria-hidden="true"><use href="#i-arrow"/></svg></a>
-          <a class="btn btn-secondary" href="https://github.com/Sameer348" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#i-github"/></svg>GitHub</a>
-          <a class="btn btn-ghost" href="#contact">Let's work together</a>
-        </div>
-        <div class="hero-apps reveal d4" aria-hidden="true">
-          <img src="icons/fluffy_merge.webp" alt="" width="44" height="44">
-          <img src="icons/sort_sphere.webp" alt="" width="44" height="44">
-          <img src="icons/arrow_flow.webp" alt="" width="44" height="44">
-          <img src="icons/lexiloop.webp" alt="" width="44" height="44">
-          <img src="icons/fitroll.webp" alt="" width="44" height="44">
-          <span>5 apps<br>on the App Store</span>
-        </div>
-      </div>
-      <div class="icon-stage reveal d2" aria-hidden="true">
-        <span class="app-icon"><img src="icons/fluffy_merge.webp" alt="" width="256" height="256"></span>
-        <span class="app-icon"><img src="icons/lexiloop.webp" alt="" width="256" height="256"></span>
-        <span class="app-icon"><img src="icons/arrow_flow.webp" alt="" width="256" height="256"></span>
-        <span class="app-icon"><img src="icons/sort_sphere.webp" alt="" width="256" height="256"></span>
-        <span class="app-icon"><img src="icons/fitroll.webp" alt="" width="256" height="256"></span>
-      </div>
+  <!-- Intro -->
+  <section class="intro wrap" aria-labelledby="intro-title">
+    <div class="intro-text">
+      <p class="small-label">Haripur, Pakistan</p>
+      <h1 id="intro-title">Sameer Tahir</h1>
+      <p class="role">Flutter &amp; iOS Developer</p>
+      <p class="intro-lede">I build mobile apps, games and useful little products.</p>
+      <p class="intro-body">Most of what I make is written in Flutter, with some Swift when a project wants to be fully native. Five of my apps are on the App Store; a few smaller experiments live on GitHub. I care about the parts people don't notice until they're missing: things like offline support, sensible defaults and motion that doesn't get in the way.</p>
+      <p class="intro-links">
+        <a class="arrow-link" href="#work">View work <span aria-hidden="true">→</span></a>
+        <a class="arrow-link" href="https://github.com/Sameer348" target="_blank" rel="noopener">GitHub <span aria-hidden="true">→</span></a>
+        <a class="arrow-link" href="#contact">Contact <span aria-hidden="true">→</span></a>
+      </p>
     </div>
 
-    <!-- ============ STATS ============ -->
-    <div class="container" style="margin-top: clamp(56px, 8vw, 96px)">
-      <dl class="stats reveal">
-        <div class="stat"><dt class="visually-hidden">Apps on the App Store</dt><dd class="stat-value" style="margin:0">5</dd><dd class="stat-label" style="margin:10px 0 0">Apps on the App Store</dd></div>
-        <div class="stat"><dt class="visually-hidden">Open-source projects</dt><dd class="stat-value" style="margin:0">3</dd><dd class="stat-label" style="margin:10px 0 0">Open-source projects</dd></div>
-        <div class="stat"><dt class="visually-hidden">Products shipped or built</dt><dd class="stat-value" style="margin:0">8</dd><dd class="stat-label" style="margin:10px 0 0">Products in this portfolio</dd></div>
-        <div class="stat"><dt class="visually-hidden">Platforms</dt><dd class="stat-value text" style="margin:0">iOS · iPadOS · Android</dd><dd class="stat-label" style="margin:10px 0 0">Platforms</dd></div>
+    <aside class="index" aria-label="Index of projects">
+      <p class="small-label">Index</p>
+      <ol class="index-list">
+        <li><a href="#fluffy-merge"><span class="n">01</span><span class="t">Fluffy Merge</span><span class="k">Game</span></a></li>
+        <li><a href="#sort-sphere"><span class="n">02</span><span class="t">Sort Sphere</span><span class="k">Game</span></a></li>
+        <li><a href="#fitroll"><span class="n">03</span><span class="t">FitRoll</span><span class="k">Fitness</span></a></li>
+        <li><a href="#lexiloop"><span class="n">04</span><span class="t">Lexiloop</span><span class="k">Education</span></a></li>
+        <li><a href="#arrow-flow"><span class="n">05</span><span class="t">Arrow Flow</span><span class="k">Game</span></a></li>
+        <li class="index-sub"><a href="#open-source"><span class="n">—</span><span class="t">3 open-source projects</span><span class="k">GitHub</span></a></li>
+      </ol>
+    </aside>
+  </section>
+
+  <!-- Work -->
+  <section class="work" id="work" aria-labelledby="work-title">
+    <div class="wrap">
+      <div class="section-head">
+        <h2 id="work-title">Work</h2>
+        <p>Apps on the App Store, roughly in the order I'd show you them.</p>
+      </div>
+
+      <!-- 01 · Fluffy Merge — feature, image right -->
+      <article class="feature" id="fluffy-merge" aria-labelledby="t-fluffy">
+        <div class="feature-text">
+          <p class="num" aria-hidden="true">01</p>
+          <div class="title-row">
+            <img class="icon" src="icons/fluffy_merge.webp" alt="" width="44" height="44">
+            <h3 id="t-fluffy">Fluffy Merge</h3>
+          </div>
+          <p class="kind">A cozy physics merge puzzle</p>
+          <p>Drop fluffy puffs into a jar, match two of a kind and watch them merge into something bigger. Every puff rolls, squishes and wobbles with real physics, and there are twelve of them to collect.</p>
+          <p class="note">All of the art and sound is generated in code. No ads, no account, and it plays offline.</p>
+          <dl class="meta">
+            <div><dt>Platform</dt><dd>iPhone &amp; iPad</dd></div>
+            <div><dt>Built with</dt><dd>Flutter, Flame, Box2D</dd></div>
+            <div><dt>Released</dt><dd>Nov 2026</dd></div>
+          </dl>
+          <p class="links">
+            <a class="arrow-link strong" href="https://apps.apple.com/app/id6838861033" target="_blank" rel="noopener">App Store <span aria-hidden="true">→</span></a>
+            <a class="arrow-link" href="https://github.com/Sameer348/Fluffy-Merge-Puzzle-Game" target="_blank" rel="noopener">Source <span aria-hidden="true">→</span></a>
+          </p>
+        </div>
+        <figure class="feature-media pair">
+          <img src="img/fluffy_1.webp" alt="Fluffy Merge gameplay: plush puffs stacked in the jar, with the caption Drop, merge &amp; grow" width="560" height="1217" loading="lazy" decoding="async">
+          <img src="img/fluffy_2.webp" alt="Fluffy Merge collection screen showing nine of twelve puffs unlocked" width="560" height="1217" loading="lazy" decoding="async">
+        </figure>
+      </article>
+
+      <!-- 02, 03 · smaller pair, asymmetric -->
+      <div class="pair-grid">
+        <article class="card card-wide" id="sort-sphere" aria-labelledby="t-sort">
+          <figure class="card-media"><img src="img/sort_1.webp" alt="Sort Sphere level 48: colored balls in glass tubes" width="560" height="1214" loading="lazy" decoding="async"></figure>
+          <div class="card-text">
+            <p class="num-sm" aria-hidden="true">02</p>
+            <h3 id="t-sort">Sort Sphere</h3>
+            <p class="kind">Ball sort puzzle</p>
+            <p>Sort the balls so each tube holds one colour. 2,000 levels, and a built-in solver checks that every one of them can be finished.</p>
+            <p class="tiny">iPhone · Flutter · Nov 2026</p>
+            <p class="links">
+              <a class="arrow-link strong" href="https://apps.apple.com/app/id6835548765" target="_blank" rel="noopener">App Store <span aria-hidden="true">→</span></a>
+              <a class="arrow-link" href="https://github.com/Sameer348/Premium-Ball-Sort" target="_blank" rel="noopener">Source <span aria-hidden="true">→</span></a>
+            </p>
+          </div>
+        </article>
+
+        <article class="card card-narrow" id="fitroll" aria-labelledby="t-fitroll">
+          <figure class="card-media"><img src="img/fitroll_1.webp" alt="FitRoll home screen with the 3D workout dice" width="560" height="1214" loading="lazy" decoding="async"></figure>
+          <div class="card-text">
+            <p class="num-sm" aria-hidden="true">03</p>
+            <h3 id="t-fitroll">FitRoll</h3>
+            <p class="kind">Workout &amp; fitness</p>
+            <p>Roll the workout dice for a fresh set of exercises, or log gym sets with a rest timer. 120+ exercise animations show the form.</p>
+            <p class="tiny">iPhone · Flutter · Sep 2026</p>
+            <p class="links">
+              <a class="arrow-link strong" href="https://apps.apple.com/app/id6813967299" target="_blank" rel="noopener">App Store <span aria-hidden="true">→</span></a>
+              <a class="arrow-link" href="https://github.com/Sameer348/fitroll" target="_blank" rel="noopener">Source <span aria-hidden="true">→</span></a>
+            </p>
+          </div>
+        </article>
+      </div>
+
+      <!-- 04 · Lexiloop — feature, image left -->
+      <article class="feature feature-flip" id="lexiloop" aria-labelledby="t-lexiloop">
+        <div class="feature-text">
+          <p class="num" aria-hidden="true">04</p>
+          <div class="title-row">
+            <img class="icon" src="icons/lexiloop.webp" alt="" width="44" height="44">
+            <h3 id="t-lexiloop">Lexiloop</h3>
+          </div>
+          <p class="kind">Learning a language, a few minutes a day</p>
+          <p>Short lessons, flashcards that bring difficult words back sooner, and quick games. It covers Spanish, French, German, Hindi, Urdu, Arabic and English.</p>
+          <p class="note">There's an AI Tutor for grammar questions and corrections, and a 60-second Speed Round for when you only have a minute.</p>
+          <dl class="meta">
+            <div><dt>Platform</dt><dd>iPhone &amp; iPad</dd></div>
+            <div><dt>Built with</dt><dd>Flutter</dd></div>
+            <div><dt>Released</dt><dd>Nov 2026</dd></div>
+          </dl>
+          <p class="links">
+            <a class="arrow-link strong" href="https://apps.apple.com/app/id6834383524" target="_blank" rel="noopener">App Store <span aria-hidden="true">→</span></a>
+          </p>
+        </div>
+        <figure class="feature-media pair">
+          <img src="img/lexiloop_1.webp" alt="Lexiloop home screen: learning Spanish with a 7-day streak and daily goal" width="560" height="1214" loading="lazy" decoding="async">
+          <img src="img/lexiloop_2.webp" alt="Lexiloop flashcard for the Spanish phrase Buenos días" width="560" height="1214" loading="lazy" decoding="async">
+        </figure>
+      </article>
+
+      <!-- 05 · Arrow Flow — feature, image right, offset -->
+      <article class="feature feature-offset" id="arrow-flow" aria-labelledby="t-arrow">
+        <div class="feature-text">
+          <p class="num" aria-hidden="true">05</p>
+          <div class="title-row">
+            <img class="icon" src="icons/arrow_flow.webp" alt="" width="44" height="44">
+            <h3 id="t-arrow">Arrow Flow</h3>
+          </div>
+          <p class="kind">One rule, 1,200 puzzles</p>
+          <p>An arrow can only leave the board when its path is clear. Find the one that's free, tap it, and the next move opens up. Every board is checked by a solver.</p>
+          <p class="note">There's a Daily Challenge, and a Tower mode where you rotate a tilted 2.5D board.</p>
+          <dl class="meta">
+            <div><dt>Platform</dt><dd>iPhone</dd></div>
+            <div><dt>Built with</dt><dd>Flutter</dd></div>
+            <div><dt>Released</dt><dd>Nov 2026</dd></div>
+          </dl>
+          <p class="links">
+            <a class="arrow-link strong" href="https://apps.apple.com/app/id6835534099" target="_blank" rel="noopener">App Store <span aria-hidden="true">→</span></a>
+            <a class="arrow-link" href="https://github.com/Sameer348/Arrow-Flow" target="_blank" rel="noopener">Source <span aria-hidden="true">→</span></a>
+          </p>
+        </div>
+        <figure class="feature-media pair">
+          <img src="img/arrow_1.webp" alt="Arrow Flow level 47: arrows on a dark grid, with the caption Tap the arrow with a clear path" width="560" height="1217" loading="lazy" decoding="async">
+          <img src="img/arrow_2.webp" alt="Arrow Flow Tower mode with a rotated 2.5D board" width="560" height="1217" loading="lazy" decoding="async">
+        </figure>
+      </article>
+    </div>
+  </section>
+
+  <!-- Open source -->
+  <section class="oss" id="open-source" aria-labelledby="oss-title">
+    <div class="wrap">
+      <div class="section-head">
+        <h2 id="oss-title">Open Source &amp; Experiments</h2>
+        <p>Smaller things, with the code out in the open.</p>
+      </div>
+      <ul class="rows">
+        <li class="row">
+          <img class="icon" src="icons/one_room.webp" alt="" width="40" height="40" loading="lazy">
+          <div class="row-main">
+            <h3>One Room</h3>
+            <p>A hand-crafted escape-room puzzle. Inspect objects, decode hidden symbols, crack the locks. No ads or third-party SDKs.</p>
+          </div>
+          <p class="row-tech">Swift · SpriteKit · iOS</p>
+          <a class="arrow-link row-link" href="https://github.com/Sameer348/One-Room-IOS-Puzzle" target="_blank" rel="noopener">GitHub <span aria-hidden="true">→</span><span class="sr">: One Room</span></a>
+        </li>
+        <li class="row">
+          <img class="icon" src="icons/glassform.webp" alt="" width="40" height="40" loading="lazy">
+          <div class="row-main">
+            <h3>Glassform</h3>
+            <p>Design glassmorphism Home Screen widgets from 35 starting points. The widgets themselves are native on each platform.</p>
+          </div>
+          <p class="row-tech">Flutter · Kotlin · SwiftUI / WidgetKit</p>
+          <a class="arrow-link row-link" href="https://github.com/Sameer348/Glassmorphism-Widget" target="_blank" rel="noopener">GitHub <span aria-hidden="true">→</span><span class="sr">: Glassform</span></a>
+        </li>
+        <li class="row">
+          <img class="icon" src="icons/bill_estimator.webp" alt="" width="40" height="40" loading="lazy">
+          <div class="row-main">
+            <h3>Electricity Bill Estimator</h3>
+            <p>Works out a monthly electricity bill in Pakistan from the units you used, slab by slab. Offline, in English and Urdu.</p>
+          </div>
+          <p class="row-tech">Flutter · Android &amp; iOS</p>
+          <a class="arrow-link row-link" href="https://github.com/Sameer348/Electricity-Bill-Estimator" target="_blank" rel="noopener">GitHub <span aria-hidden="true">→</span><span class="sr">: Electricity Bill Estimator</span></a>
+        </li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- About -->
+  <section class="about" id="about" aria-labelledby="about-title">
+    <div class="wrap about-grid">
+      <h2 id="about-title">About</h2>
+      <div class="about-text">
+        <p>I'm a developer based in Haripur, Pakistan, and I like building small, polished software. Most of my work is in Flutter and iOS: games, a language app, a workout app, and experiments that solve small everyday problems, like working out this month's electricity bill.</p>
+        <p>I usually take a project the whole way myself, from the first rough prototype to the screenshots and the App Store listing. If something turns out to be useful to other developers, I put the code on GitHub.</p>
+        <p class="aside">Currently building mobile products with Flutter &amp; Swift.</p>
+      </div>
+      <dl class="tools">
+        <div><dt>Languages</dt><dd>Dart, Swift, Kotlin</dd></div>
+        <div><dt>Frameworks</dt><dd>Flutter, SpriteKit, Flame, Box2D, SwiftUI / WidgetKit</dd></div>
+        <div><dt>Platforms</dt><dd>iOS, iPadOS, Android</dd></div>
       </dl>
     </div>
   </section>
 
-  <!-- ============ WORK ============ -->
-  <section class="section" id="work" aria-labelledby="work-title">
-    <div class="container">
-      <header class="section-header reveal">
-        <span class="eyebrow">Selected work</span>
-        <h2 id="work-title">Apps live on the App Store.</h2>
-        <p>Games, learning and fitness apps, each designed, built and published end to end.</p>
-      </header>
-
-      <div class="cases">
-        <!-- Case: Fluffy Merge -->
-        <article class="case reveal" style="--tint: 255, 140, 196" aria-labelledby="c-fluffy">
-          <span class="case-index" aria-hidden="true"><b>01</b> / 03</span>
-          <div class="case-visual" aria-hidden="true">
-            <figure class="phone phone-back"><img src="img/fluffy_2.webp" alt="" width="560" height="1217" loading="lazy" decoding="async"></figure>
-            <figure class="phone phone-front"><img src="img/fluffy_1.webp" alt="" width="560" height="1217" loading="lazy" decoding="async"></figure>
-          </div>
-          <div class="case-body">
-            <div class="case-head">
-              <img class="case-icon" src="icons/fluffy_merge.webp" alt="Fluffy Merge app icon" width="56" height="56" loading="lazy">
-              <div><p class="case-kicker">Game · Puzzle</p><h3 id="c-fluffy">Fluffy Merge</h3></div>
-            </div>
-            <p class="case-lede">A cozy physics merge puzzle. Drop fluffy puffs into the jar, match two of a kind and watch them merge into something bigger and fluffier.</p>
-            <ul class="case-points">
-              <li>Real physics: every puff rolls, squishes, wobbles and bounces.</li>
-              <li>12 plush creatures to discover, power-ups, daily challenges and a 7-day streak.</li>
-              <li>All art and sound are made in code. No ads, no account, plays offline.</li>
-            </ul>
-            <dl class="case-meta">
-              <div class="meta-row"><dt>Platform</dt><dd>iPhone &amp; iPad</dd></div>
-              <div class="meta-row"><dt>Built with</dt><dd><ul class="chips"><li class="chip chip-accent">Flutter</li><li class="chip">Flame</li><li class="chip">Box2D</li></ul></dd></div>
-            </dl>
-            <div class="case-actions">
-              <a class="btn btn-primary btn-sm" href="https://apps.apple.com/app/id6838861033" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#i-apple"/></svg>View on the App Store</a>
-              <a class="btn btn-secondary btn-sm" href="https://github.com/Sameer348/Fluffy-Merge-Puzzle-Game" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#i-github"/></svg>Source</a>
-            </div>
-          </div>
-        </article>
-
-        <!-- Case: Lexiloop -->
-        <article class="case reveal" style="--tint: 98, 92, 255" aria-labelledby="c-lexiloop">
-          <span class="case-index" aria-hidden="true"><b>02</b> / 03</span>
-          <div class="case-visual" aria-hidden="true">
-            <figure class="phone phone-back"><img src="img/lexiloop_2.webp" alt="" width="560" height="1214" loading="lazy" decoding="async"></figure>
-            <figure class="phone phone-front"><img src="img/lexiloop_1.webp" alt="" width="560" height="1214" loading="lazy" decoding="async"></figure>
-          </div>
-          <div class="case-body">
-            <div class="case-head">
-              <img class="case-icon" src="icons/lexiloop.webp" alt="Lexiloop app icon" width="56" height="56" loading="lazy">
-              <div><p class="case-kicker">Education · Language learning</p><h3 id="c-lexiloop">Lexiloop: Learn Languages</h3></div>
-            </div>
-            <p class="case-lede">Learn a new language a few minutes a day. Lexiloop turns vocabulary into short lessons, smart flashcards and quick games.</p>
-            <ul class="case-points">
-              <li>Seven languages: Spanish, French, German, Hindi, Urdu, Arabic and English.</li>
-              <li>An AI Tutor explains grammar, corrects your sentences and runs practice conversations.</li>
-              <li>Flashcards bring difficult words back sooner; a 60-second Speed Round keeps it fun.</li>
-            </ul>
-            <dl class="case-meta">
-              <div class="meta-row"><dt>Platform</dt><dd>iPhone &amp; iPad</dd></div>
-              <div class="meta-row"><dt>Built with</dt><dd><ul class="chips"><li class="chip chip-accent">Flutter</li><li class="chip">Dart</li></ul></dd></div>
-            </dl>
-            <div class="case-actions">
-              <a class="btn btn-primary btn-sm" href="https://apps.apple.com/app/id6834383524" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#i-apple"/></svg>View on the App Store</a>
-            </div>
-          </div>
-        </article>
-
-        <!-- Case: Arrow Flow -->
-        <article class="case reveal" style="--tint: 56, 189, 248" aria-labelledby="c-arrow">
-          <span class="case-index" aria-hidden="true"><b>03</b> / 03</span>
-          <div class="case-visual" aria-hidden="true">
-            <figure class="phone phone-back"><img src="img/arrow_2.webp" alt="" width="560" height="1217" loading="lazy" decoding="async"></figure>
-            <figure class="phone phone-front"><img src="img/arrow_1.webp" alt="" width="560" height="1217" loading="lazy" decoding="async"></figure>
-          </div>
-          <div class="case-body">
-            <div class="case-head">
-              <img class="case-icon" src="icons/arrow_flow.webp" alt="Arrow Flow app icon" width="56" height="56" loading="lazy">
-              <div><p class="case-kicker">Game · Puzzle</p><h3 id="c-arrow">Arrow Flow: Arrow Puzzle Game</h3></div>
-            </div>
-            <p class="case-lede">A calm, clever puzzle built on one rule: an arrow can only leave the board when its path is clear.</p>
-            <ul class="case-points">
-              <li>1,200+ puzzles, every one checked by a solver so every board is solvable.</li>
-              <li>Seven modes, including a Daily Challenge and a rotating 2.5D Tower mode.</li>
-              <li>Smooth arrow flights, glowing trails, haptics and combo multipliers.</li>
-            </ul>
-            <dl class="case-meta">
-              <div class="meta-row"><dt>Platform</dt><dd>iPhone</dd></div>
-              <div class="meta-row"><dt>Built with</dt><dd><ul class="chips"><li class="chip chip-accent">Flutter</li><li class="chip">Dart</li></ul></dd></div>
-            </dl>
-            <div class="case-actions">
-              <a class="btn btn-primary btn-sm" href="https://apps.apple.com/app/id6835534099" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#i-apple"/></svg>View on the App Store</a>
-              <a class="btn btn-secondary btn-sm" href="https://github.com/Sameer348/Arrow-Flow" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#i-github"/></svg>Source</a>
-            </div>
-          </div>
-        </article>
-      </div>
-
-      <div class="app-grid">
-        <!-- App: Sort Sphere -->
-        <article class="app-card reveal" style="--tint: 56, 140, 220" aria-labelledby="a-sort">
-          <div class="app-card-body">
-            <img class="case-icon" src="icons/sort_sphere.webp" alt="Sort Sphere app icon" width="48" height="48" loading="lazy">
-            <h3 id="a-sort">Sort Sphere: Ball Sort Puzzle</h3>
-            <p>A calm color-sorting puzzle with 2,000 levels, a Daily Challenge and four more modes. A built-in solver checks every level.</p>
-            <ul class="chips"><li class="chip">Puzzle</li><li class="chip">iPhone</li><li class="chip chip-accent">Flutter</li></ul>
-            <div class="case-actions">
-              <a class="btn btn-primary btn-sm" href="https://apps.apple.com/app/id6835548765" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#i-apple"/></svg>App Store</a>
-              <a class="btn btn-secondary btn-sm" href="https://github.com/Sameer348/Premium-Ball-Sort" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#i-github"/></svg>Source</a>
-            </div>
-          </div>
-          <div class="app-card-visual" aria-hidden="true"><figure class="phone" style="margin:0"><img src="img/sort_1.webp" alt="" width="560" height="1214" loading="lazy" decoding="async"></figure></div>
-        </article>
-
-        <!-- App: FitRoll -->
-        <article class="app-card reveal d1" style="--tint: 255, 110, 60" aria-labelledby="a-fitroll">
-          <div class="app-card-body">
-            <img class="case-icon" src="icons/fitroll.webp" alt="FitRoll app icon" width="48" height="48" loading="lazy">
-            <h3 id="a-fitroll">FitRoll Workout &amp; Fitness</h3>
-            <p>Roll the 3D workout dice for fresh exercise combos, or log gym sets with structured splits and a rest timer. 120+ exercise animations.</p>
-            <ul class="chips"><li class="chip">Health &amp; Fitness</li><li class="chip">iPhone</li><li class="chip chip-accent">Flutter</li></ul>
-            <div class="case-actions">
-              <a class="btn btn-primary btn-sm" href="https://apps.apple.com/app/id6813967299" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#i-apple"/></svg>App Store</a>
-              <a class="btn btn-secondary btn-sm" href="https://github.com/Sameer348/fitroll" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#i-github"/></svg>Source</a>
-            </div>
-          </div>
-          <div class="app-card-visual" aria-hidden="true"><figure class="phone" style="margin:0"><img src="img/fitroll_1.webp" alt="" width="560" height="1214" loading="lazy" decoding="async"></figure></div>
-        </article>
-      </div>
-    </div>
-  </section>
-
-  <!-- ============ OPEN SOURCE ============ -->
-  <section class="section" id="open-source" aria-labelledby="oss-title">
-    <div class="container">
-      <header class="section-header reveal">
-        <span class="eyebrow">Open source &amp; experiments</span>
-        <h2 id="oss-title">Built in the open.</h2>
-        <p>Native experiments and useful tools. The full source is on GitHub.</p>
-      </header>
-      <div class="oss-grid">
-        <article class="oss-card reveal">
-          <div class="oss-shot"><img src="img/oneroom.webp" alt="One Room: the lamplit study where the puzzle takes place" width="560" height="1217" loading="lazy" decoding="async"></div>
-          <div class="oss-body">
-            <div class="oss-top"><h3>One Room</h3><svg class="gh-icon" aria-hidden="true"><use href="#i-github"/></svg></div>
-            <p>A hand-crafted escape-room puzzle in Swift &amp; SpriteKit. Inspect objects, decode hidden symbols and crack the locks. No ads or third-party SDKs.</p>
-            <ul class="chips"><li class="chip chip-accent">Swift</li><li class="chip">SpriteKit</li><li class="chip">iOS</li></ul>
-            <a class="oss-link stretched" href="https://github.com/Sameer348/One-Room-IOS-Puzzle" target="_blank" rel="noopener">View on GitHub <svg class="arrow" aria-hidden="true"><use href="#i-external"/></svg><span class="visually-hidden">: One Room (opens in a new tab)</span></a>
-          </div>
-        </article>
-        <article class="oss-card reveal d1">
-          <div class="oss-shot"><img src="img/glassform.webp" alt="Glassform home screen showing frosted glass clock widgets" width="560" height="1217" loading="lazy" decoding="async"></div>
-          <div class="oss-body">
-            <div class="oss-top"><h3>Glassform</h3><svg class="gh-icon" aria-hidden="true"><use href="#i-github"/></svg></div>
-            <p>Design glassmorphism Home Screen widgets from 35 designs. The widgets are native on both platforms, drawn from the design you make.</p>
-            <ul class="chips"><li class="chip chip-accent">Flutter</li><li class="chip">Kotlin</li><li class="chip">SwiftUI · WidgetKit</li></ul>
-            <a class="oss-link stretched" href="https://github.com/Sameer348/Glassmorphism-Widget" target="_blank" rel="noopener">View on GitHub <svg class="arrow" aria-hidden="true"><use href="#i-external"/></svg><span class="visually-hidden">: Glassform (opens in a new tab)</span></a>
-          </div>
-        </article>
-        <article class="oss-card reveal d2">
-          <div class="oss-shot"><img src="img/bill.webp" alt="Electricity Bill Estimator result screen with a slab-by-slab breakdown" width="560" height="1247" loading="lazy" decoding="async"></div>
-          <div class="oss-body">
-            <div class="oss-top"><h3>Electricity Bill Estimator</h3><svg class="gh-icon" aria-hidden="true"><use href="#i-github"/></svg></div>
-            <p>Estimate your monthly electricity bill in Pakistan from units used, with tariff slabs, taxes and an appliance calculator. Offline, in English &amp; Urdu.</p>
-            <ul class="chips"><li class="chip chip-accent">Flutter</li><li class="chip">Android &amp; iOS</li><li class="chip">Urdu RTL</li></ul>
-            <a class="oss-link stretched" href="https://github.com/Sameer348/Electricity-Bill-Estimator" target="_blank" rel="noopener">View on GitHub <svg class="arrow" aria-hidden="true"><use href="#i-external"/></svg><span class="visually-hidden">: Electricity Bill Estimator (opens in a new tab)</span></a>
-          </div>
-        </article>
-      </div>
-    </div>
-  </section>
-
-  <!-- ============ ABOUT ============ -->
-  <section class="section" id="about" aria-labelledby="about-title">
-    <div class="container">
-      <header class="section-header reveal">
-        <span class="eyebrow">About</span>
-        <h2 id="about-title">Independent developer, product builder.</h2>
-      </header>
-      <div class="about">
-        <div class="about-copy reveal">
-          <p>I'm <strong>Sameer Tahir</strong>, a Flutter &amp; iOS developer from Haripur, Pakistan. I like building mobile products that feel finished: calm games, learning tools, fitness apps and small utilities that solve a real problem.</p>
-          <p>I care about the details people notice without thinking about them: smooth motion, readable layouts, apps that work offline and respect privacy. I take ideas all the way from the first prototype to a published App Store listing.</p>
-          <p>When something is worth sharing, I open-source it, like a native SpriteKit escape room or a widget studio with real native widgets on both platforms.</p>
-        </div>
-        <aside class="stack reveal d1" aria-label="Tech stack">
-          <h3>Languages &amp; frameworks</h3>
-          <ul class="chips"><li class="chip">Flutter</li><li class="chip">Dart</li><li class="chip">Swift</li><li class="chip">Kotlin</li></ul>
-          <h3>Games &amp; graphics</h3>
-          <ul class="chips"><li class="chip">SpriteKit</li><li class="chip">Flame</li><li class="chip">Box2D</li></ul>
-          <h3>Platforms</h3>
-          <ul class="chips"><li class="chip">iOS</li><li class="chip">iPadOS</li><li class="chip">Android</li><li class="chip">SwiftUI · WidgetKit</li></ul>
-        </aside>
-      </div>
-    </div>
-  </section>
-
-  <!-- ============ CONTACT ============ -->
-  <section class="section" id="contact" aria-labelledby="contact-title">
-    <div class="container">
-      <div class="contact reveal">
-        <span class="eyebrow">Contact</span>
-        <h2 id="contact-title">Have an app in mind? Let's build it.</h2>
-        <p>Want to talk about a mobile app, a game or a collaboration? The quickest way to reach me is a message on LinkedIn or Instagram.</p>
-        <div class="hero-actions">
-          <a class="btn btn-primary" href="https://www.linkedin.com/in/sameer-tahir-95a355202/" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#i-linkedin"/></svg>Message on LinkedIn</a>
-          <a class="btn btn-secondary" href="https://www.instagram.com/sameer_tahir12/" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#i-instagram"/></svg>DM on Instagram</a>
-        </div>
+  <!-- Contact -->
+  <section class="contact" id="contact" aria-labelledby="contact-title">
+    <div class="wrap about-grid">
+      <h2 id="contact-title">Contact</h2>
+      <div class="about-text">
+        <p>The easiest way to reach me is a message on LinkedIn or Instagram. I'm happy to talk about any of these apps, or about one you're thinking of building.</p>
+        <p class="intro-links">
+          <a class="arrow-link" href="https://www.linkedin.com/in/sameer-tahir-95a355202/" target="_blank" rel="noopener">LinkedIn <span aria-hidden="true">→</span></a>
+          <a class="arrow-link" href="https://www.instagram.com/sameer_tahir12/" target="_blank" rel="noopener">Instagram <span aria-hidden="true">→</span></a>
+          <a class="arrow-link" href="https://github.com/Sameer348" target="_blank" rel="noopener">GitHub <span aria-hidden="true">→</span></a>
+        </p>
       </div>
     </div>
   </section>
 </main>
 
-<!-- ============ FOOTER ============ -->
-<footer class="footer">
-  <div class="container footer-inner">
+<footer class="site-footer">
+  <div class="wrap footer-row">
     <div>
-      <a class="brand" href="#top"><span class="brand-mark" aria-hidden="true">ST</span><span>Sameer Tahir</span></a>
-      <p class="footer-role">Flutter &amp; iOS App Developer</p>
+      <p class="foot-name">Sameer Tahir</p>
+      <p class="foot-role">Flutter &amp; iOS Developer</p>
     </div>
-    <ul class="socials" aria-label="Social profiles">
-      <li><a class="social" href="https://www.instagram.com/sameer_tahir12/" target="_blank" rel="noopener" aria-label="Instagram (opens in a new tab)"><svg aria-hidden="true"><use href="#i-instagram"/></svg></a></li>
-      <li><a class="social" href="https://www.linkedin.com/in/sameer-tahir-95a355202/" target="_blank" rel="noopener" aria-label="LinkedIn (opens in a new tab)"><svg aria-hidden="true"><use href="#i-linkedin"/></svg></a></li>
-      <li><a class="social" href="https://github.com/Sameer348" target="_blank" rel="noopener" aria-label="GitHub (opens in a new tab)"><svg aria-hidden="true"><use href="#i-github"/></svg></a></li>
-    </ul>
-    <div class="copyright"><span>© 2026 Sameer Tahir. Built with care.</span><a href="#top">Back to top ↑</a></div>
+    <p class="foot-links">
+      <a href="https://github.com/Sameer348" target="_blank" rel="noopener">GitHub</a>
+      <span aria-hidden="true">·</span>
+      <a href="https://www.linkedin.com/in/sameer-tahir-95a355202/" target="_blank" rel="noopener">LinkedIn</a>
+      <span aria-hidden="true">·</span>
+      <a href="https://www.instagram.com/sameer_tahir12/" target="_blank" rel="noopener">Instagram</a>
+    </p>
+    <p class="foot-copy">© 2026 Sameer Tahir</p>
   </div>
 </footer>
 
