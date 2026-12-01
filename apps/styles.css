@@ -1,15 +1,16 @@
 /* Sameer Tahir — portfolio
-   Warm neutral page; the app artwork supplies the colour. One accent, used for links on hover/focus and small markers. */
+   Warm neutral page; the app artwork supplies the colour. One accent, used for links on hover/focus and small markers. Dark charcoal theme. */
 
 :root {
-  --paper: #f6f3ec;
-  --paper-2: #efebe2;
-  --ink: #1c1b19;
-  --ink-2: #4c4842;
-  --ink-3: #6f6a62;   /* ≥4.5:1 on --paper */
-  --rule: #e0dbd0;
-  --rule-2: #cfc8ba;
-  --accent: #b3501e;  /* burnt orange, ≥4.5:1 on --paper */
+  --paper: #131211;
+  --paper-2: #1b1a18;
+  --ink: #edeae4;
+  --ink-2: #c3beb5;
+  --ink-3: #9a958c;   /* ≥4.5:1 on --paper and --paper-2 */
+  --rule: #2a2825;
+  --rule-2: #3a3732;
+  --rule-strong: #5c574f;
+  --accent: #e8834a;  /* warm orange, used sparingly */
 
   --font: -apple-system, BlinkMacSystemFont, "SF Pro Text", "Inter", "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
   --mono: ui-monospace, "SF Mono", Menlo, Consolas, monospace;
@@ -34,12 +35,12 @@ img { display: block; max-width: 100%; height: auto; }
 h1, h2, h3, p, figure, dl, dd, ol, ul { margin: 0; padding: 0; }
 ol, ul { list-style: none; }
 a { color: inherit; }
-::selection { background: #f0d6c4; }
+::selection { background: rgba(232, 131, 74, 0.35); color: #fff; }
 :focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; border-radius: 2px; }
 
 .wrap { max-width: var(--wrap); margin: 0 auto; padding: 0 var(--pad); }
 .sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
-.skip { position: absolute; left: 12px; top: -48px; padding: 8px 12px; background: var(--ink); color: var(--paper); text-decoration: none; z-index: 20; }
+.skip { position: absolute; left: 12px; top: -48px; padding: 8px 12px; background: var(--ink); color: #131211; text-decoration: none; z-index: 20; }
 .skip:focus { top: 12px; }
 
 /* ---------- links ---------- */
@@ -85,7 +86,7 @@ a { color: inherit; }
 .intro-body { color: var(--ink-2); max-width: 58ch; margin-top: 18px; }
 .intro-links { display: flex; flex-wrap: wrap; column-gap: 28px; margin-top: 22px; }
 
-.index { border-top: 1px solid var(--ink); padding-top: 14px; }
+.index { border-top: 1px solid var(--rule-strong); padding-top: 14px; }
 .index-list { margin-top: 10px; counter-reset: none; }
 .index-list a {
   display: grid; grid-template-columns: 30px 1fr auto; align-items: baseline; gap: 8px;
@@ -113,9 +114,9 @@ a { color: inherit; }
 .feature-offset .feature-media { margin-right: calc(var(--pad) * -0.5); }
 .feature-text > p:not(.num):not(.kind):not(.links) { color: var(--ink-2); margin-top: 16px; max-width: 46ch; }
 .feature-text .note { font-size: 15.5px; color: var(--ink-3) !important; }
-.num { font: 300 clamp(56px, 7vw, 88px)/0.9 var(--font); letter-spacing: -0.05em; color: var(--rule-2); margin-bottom: 18px; font-variant-numeric: tabular-nums; }
+.num { font: 300 clamp(56px, 7vw, 88px)/0.9 var(--font); letter-spacing: -0.05em; color: #4a4640; margin-bottom: 18px; font-variant-numeric: tabular-nums; }
 .title-row { display: flex; align-items: center; gap: 14px; }
-.icon { width: 44px; height: 44px; border-radius: 22%; box-shadow: 0 0 0 1px rgba(0, 0, 0, 0.08); flex: none; }
+.icon { width: 44px; height: 44px; border-radius: 22%; box-shadow: 0 0 0 1px rgba(255, 255, 255, 0.1); flex: none; }
 .feature h3 { font-size: clamp(26px, 3vw, 34px); font-weight: 650; letter-spacing: -0.03em; line-height: 1.1; }
 .meta { margin-top: 26px; border-top: 1px solid var(--rule); }
 .meta div { display: grid; grid-template-columns: 110px 1fr; padding: 9px 0; border-bottom: 1px solid var(--rule); font-size: 14.5px; }
@@ -123,13 +124,13 @@ a { color: inherit; }
 .links { display: flex; flex-wrap: wrap; column-gap: 26px; margin-top: 18px; }
 
 .feature-media { background: var(--paper-2); border: 1px solid var(--rule); padding: clamp(18px, 3vw, 36px); display: grid; grid-template-columns: 1fr 1fr; gap: clamp(12px, 2vw, 24px); align-items: start; overflow: hidden; }
-.feature-media img { width: 100%; border-radius: 6px; box-shadow: 0 1px 2px rgba(0, 0, 0, 0.08); transition: transform 400ms var(--ease); }
+.feature-media img { width: 100%; border-radius: 6px; box-shadow: 0 0 0 1px rgba(255, 255, 255, 0.06), 0 8px 24px -12px rgba(0, 0, 0, 0.6); transition: transform 400ms var(--ease); }
 .feature-media img:nth-child(2) { margin-top: 14%; }
 .feature:hover .feature-media img:first-child { transform: translateY(-4px); }
 
 /* ---------- smaller cards (asymmetric pair) ---------- */
 .pair-grid { display: grid; grid-template-columns: minmax(0, 7fr) minmax(0, 5fr); gap: clamp(24px, 4vw, 48px); padding-bottom: clamp(72px, 10vw, 120px); align-items: start; }
-.card { border-top: 1px solid var(--ink); padding-top: 20px; }
+.card { border-top: 1px solid var(--rule-strong); padding-top: 20px; }
 .card-wide { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 28px; }
 .card-narrow { margin-top: clamp(0px, 6vw, 80px); display: grid; grid-template-columns: 112px minmax(0, 1fr); gap: 20px; align-items: start; }
 .card-media { background: var(--paper-2); border: 1px solid var(--rule); overflow: hidden; }
@@ -146,7 +147,7 @@ a { color: inherit; }
 
 /* ---------- open source rows ---------- */
 .oss { padding-bottom: clamp(72px, 10vw, 112px); }
-.rows { border-top: 1px solid var(--ink); }
+.rows { border-top: 1px solid var(--rule-strong); }
 .row {
   display: grid; grid-template-columns: 40px minmax(0, 1fr) 220px 110px; gap: 24px; align-items: center;
   padding: 22px 0; border-bottom: 1px solid var(--rule);
@@ -171,7 +172,7 @@ a { color: inherit; }
 .contact .about-text p:first-child { font-size: 17px; color: var(--ink-2); }
 
 /* ---------- footer ---------- */
-.site-footer { border-top: 1px solid var(--ink); padding: 28px 0 40px; font-size: 14.5px; }
+.site-footer { border-top: 1px solid var(--rule-strong); padding: 28px 0 40px; font-size: 14.5px; }
 .footer-row { display: grid; grid-template-columns: 1fr auto auto; gap: 24px 40px; align-items: start; }
 .foot-name { font-weight: 600; }
 .foot-role, .foot-copy { color: var(--ink-3); }
@@ -234,3 +235,8 @@ a { color: inherit; }
   .tools { grid-column: 1; }
   .footer-row { grid-template-columns: 1fr; gap: 12px; }
 }
+
+/* ---------- accent touches (dark theme) ---------- */
+.small-label, .index-list .n, .num-sm { color: var(--accent); }
+.site-nav a[aria-current] { text-decoration-color: var(--accent); }
+.arrow-link.strong span[aria-hidden] { color: var(--accent); }
