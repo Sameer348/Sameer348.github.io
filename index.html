@@ -11,10 +11,10 @@
 <style>
 /* VOICE occasion: a personal site, confident and a little playful
    IDEA a developer's home screen: the apps are real icons you can pick up and toss
-   PICTURE hero playground: Sameer's portrait with his 12 app icons falling, piling and throwable
+   PICTURE hero stage: Sameer's portrait framed by two tidy columns of his 12 app icons, each linking to its app
    COLOUR warm stone hero (#F5F2ED), ink #151413, white ground, deep green #0E7C66 for actions and the contact band
    TYPE Outfit 800 display + Inter text
-   LAYOUT laptop: name and intro across the top of the band, playground full width beneath; phone: same order, stacked */
+   LAYOUT laptop: name and intro across the top of the band, stage full width beneath; phone: portrait with icons in a grid under it */
 :root{color-scheme:light dark;--bg:light-dark(#ffffff,#131211);--ink:light-dark(#151413,#f3efe9);--muted:light-dark(#5f5a55,#b3aca4);--soft:light-dark(#f6f2ec,#1d1b19);--line:light-dark(#e7e1d8,#2c2926);--cream:light-dark(#F5F2ED,#171a19);--green:#0E7C66;--link:light-dark(#0E7C66,#4FD1AD);--tint:light-dark(#E2F1EC,#1d2b27);--dark:#151413}
 :root[data-theme=light]{color-scheme:light}
 :root[data-theme=dark]{color-scheme:dark}
@@ -47,16 +47,22 @@ nav ul a:hover{text-decoration:underline;text-underline-offset:5px}
 .top h1{font-size:clamp(56px,10vw,128px);font-weight:800;letter-spacing:-.04em;line-height:.92}
 .top .lead{font-size:clamp(17px,1.6vw,20px);line-height:1.5;max-width:520px}
 .top .ctas{display:flex;flex-wrap:wrap;gap:12px;margin-top:22px}
-.play{position:relative;max-width:1240px;margin:28px auto 0;height:clamp(380px,46vw,540px);border-radius:28px 28px 0 0;background:linear-gradient(180deg,light-dark(#ECE5DA,#23282a) 0%,light-dark(#DFD5C6,#1c2022) 100%);overflow:hidden;touch-action:pan-y;user-select:none;-webkit-user-select:none}
-.play::after{content:"";position:absolute;left:0;right:0;bottom:0;height:14px;background:light-dark(#CFC3B1,#2d3235)}
-.me{position:absolute;left:50%;bottom:0;transform:translateX(-50%);pointer-events:none;filter:drop-shadow(0 18px 30px rgba(40,30,20,.22))}
-.ico{position:absolute;left:0;top:0;border-radius:23%;cursor:grab;touch-action:none;will-change:transform;box-shadow:0 8px 18px rgba(30,25,20,.25);background:#fff;overflow:hidden}
-.ico img{width:100%;height:100%;object-fit:cover;pointer-events:none}
-.ico.held{cursor:grabbing;box-shadow:0 18px 32px rgba(30,25,20,.35);z-index:5}
-.ico .bf{width:100%;height:100%;display:grid;place-items:center;background:linear-gradient(135deg,#FF9A3D,#E0592A);color:#fff;font:800 20px Outfit,sans-serif}
-.hint{position:absolute;left:20px;top:18px;max-width:260px;font-size:15px;font-weight:600;color:#151413;background:rgba(255,255,255,.75);padding:8px 14px;border-radius:14px}
-.shake{position:absolute;right:16px;top:14px;min-height:44px;padding:0 18px;border-radius:999px;border:0;background:var(--green);color:#fff;font:700 15px Inter,sans-serif;cursor:pointer}
-.shake:active{transform:translateY(2px)}
+.stage{position:relative;max-width:1240px;margin:28px auto 0;height:clamp(400px,44vw,540px);border-radius:28px 28px 0 0;background:radial-gradient(42% 70% at 50% 62%,light-dark(#ffffff,#2a2f30) 0%,transparent 70%),linear-gradient(180deg,light-dark(#ECE5DA,#202426) 0%,light-dark(#E2D9CB,#1a1d1f) 100%);overflow:hidden}
+.stage::before{content:"";position:absolute;left:50%;top:56%;width:min(78%,820px);aspect-ratio:1;transform:translate(-50%,-50%);border-radius:50%;border:1px solid light-dark(rgba(21,20,19,.08),rgba(255,255,255,.07));box-shadow:0 0 0 70px light-dark(rgba(255,255,255,.18),rgba(255,255,255,.015))}
+.me{position:absolute;left:50%;bottom:0;transform:translateX(-50%);width:min(62%,560px);filter:drop-shadow(0 18px 30px rgba(20,20,20,.2))}
+.icons{position:absolute;inset:0;pointer-events:none}
+.ico{position:absolute;width:clamp(52px,5.4vw,68px);aspect-ratio:1;border-radius:23%;overflow:hidden;pointer-events:auto;background:#fff;box-shadow:0 10px 22px rgba(20,20,20,.16),0 0 0 1px rgba(0,0,0,.05);transform:translate(-50%,-50%);transition:transform .2s,box-shadow .2s}
+.ico img{width:100%;height:100%;object-fit:cover}
+.ico .bf{width:100%;height:100%;display:grid;place-items:center;background:linear-gradient(135deg,#FF9A3D,#E0592A);color:#fff;font:800 17px Outfit,sans-serif}
+.ico:hover,.ico:focus-visible{transform:translate(-50%,-58%) scale(1.06);box-shadow:0 16px 30px rgba(20,20,20,.24)}
+.tip{position:absolute;left:50%;top:calc(100% + 8px);transform:translateX(-50%);white-space:nowrap;font-size:13px;font-weight:600;background:var(--dark);color:#fff;padding:4px 10px;border-radius:8px;opacity:0;pointer-events:none;transition:opacity .15s}
+.icowrap{position:absolute;transform:translate(-50%,-50%)}
+.icowrap .ico{position:relative;display:block;transform:none}
+.icowrap .ico:hover,.icowrap .ico:focus-visible{transform:translateY(-6px) scale(1.06)}
+.icowrap:hover .tip,.icowrap:focus-within .tip{opacity:1}
+.cap{position:absolute;left:50%;bottom:22px;transform:translateX(-50%);font-size:14px;font-weight:600;color:light-dark(#4d4842,#c9c2b9);background:light-dark(rgba(255,255,255,.8),rgba(0,0,0,.45));padding:6px 14px;border-radius:999px;white-space:nowrap}
+@keyframes rise{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
+.icowrap>.ico{animation:rise .6s both;animation-delay:calc(var(--i)*60ms + 150ms)}
 
 /* numbers strip */
 .strip{background:var(--dark);color:#fff}
@@ -122,9 +128,10 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px 2
 
 @media(max-width:1100px){.apps{grid-template-columns:repeat(2,minmax(0,1fr))}.sites{grid-template-columns:repeat(2,minmax(0,1fr))}.sites .site:last-child{grid-column:1/-1}}
 @media(max-width:860px){.top,.head,.how,.contact .wrap{grid-template-columns:minmax(0,1fr)}.wip{grid-template-columns:minmax(0,1fr)}}
-@media(max-width:600px){nav ul{gap:2px 16px;font-size:15px}.apps{gap:12px}.card .bd{padding:12px}.card p{font-size:14px}.hint{left:12px;right:110px;top:12px;font-size:13.5px}.sites{grid-template-columns:minmax(0,1fr)}.sites .site:last-child{grid-column:auto}.play{border-radius:20px 20px 0 0}}
+@media(max-width:760px){.stage{height:auto;padding-top:262px;padding-bottom:18px;border-radius:20px 20px 0 0}.me{width:min(78%,330px);height:auto;top:10px;bottom:auto}.stage::before{top:170px;width:120%}.icons{position:relative;z-index:1;inset:auto;display:grid;box-shadow:0 -8px 24px rgba(20,20,20,.12);grid-template-columns:repeat(6,minmax(0,1fr));gap:12px;padding:16px;margin:0 12px;border-radius:20px;background:light-dark(rgba(255,255,255,.85),rgba(0,0,0,.4));pointer-events:auto}.icowrap{position:relative;left:auto!important;top:auto!important;transform:none;display:flex;justify-content:center}.ico{width:100%;max-width:56px}.tip{display:none}.cap{display:none}}
+@media(max-width:600px){nav ul{gap:2px 16px;font-size:15px}.apps{gap:12px}.card .bd{padding:12px}.card p{font-size:14px}.sites{grid-template-columns:minmax(0,1fr)}.sites .site:last-child{grid-column:auto}.play{border-radius:20px 20px 0 0}}
 @media(max-width:420px){.apps{grid-template-columns:minmax(0,1fr)}}
-@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.btn{transition:none}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.btn,.ico{transition:none}.icowrap>.ico{animation:none}}
 </style>
 </head>
 <body>
@@ -149,10 +156,10 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px 2
       </div>
     </div>
   </div>
-  <div class="play" id="play" aria-label="Sameer's portrait with his app icons. Drag an icon to throw it.">
-    <p class="hint">These are my apps. Grab one and throw it.</p>
-    <button class="shake" id="shake" type="button">Shake</button>
-    <img class="me" id="me" src="img/sameer.webp" alt="Portrait of Sameer Tahir">
+  <div class="stage" id="stage">
+    <img class="me" src="img/sameer.webp" alt="Portrait of Sameer Tahir">
+    <div class="icons" id="icons" aria-label="My apps"></div>
+    <p class="cap">12 apps &amp; games, built from scratch</p>
   </div>
 </header>
 
@@ -246,96 +253,22 @@ const sites=[
  {n:'Thennmini Labs',m:'TL',c:'#2a9d8f',d:'Website for a software studio.',u:'thennmininaturals.online'}
 ];
 const $=s=>document.querySelector(s);
-$('#apps').innerHTML=apps.map(a=>`<article class="card"><div class="shot"><img src="img/${a.s}.webp" alt="${a.n} screenshot" loading="lazy"></div><div class="bd"><div class="nm"><img src="img/icon_${a.i}.webp" alt=""><div><h3>${a.n}</h3><div class="kind">${a.k}</div></div></div><p>${a.d}</p><div class="links">${a.as?`<a href="${AS+a.as}" target="_blank" rel="noopener">App Store</a>`:''}${a.gh?`<a href="${GH+a.gh}" target="_blank" rel="noopener">Source code</a>`:''}${a.t?`<span class="tag">${a.t}</span>`:''}</div></div></article>`).join('');
+$('#apps').innerHTML=apps.map(a=>`<article class="card" id="app-${a.i}"><div class="shot"><img src="img/${a.s}.webp" alt="${a.n} screenshot" loading="lazy"></div><div class="bd"><div class="nm"><img src="img/icon_${a.i}.webp" alt=""><div><h3>${a.n}</h3><div class="kind">${a.k}</div></div></div><p>${a.d}</p><div class="links">${a.as?`<a href="${AS+a.as}" target="_blank" rel="noopener">App Store</a>`:''}${a.gh?`<a href="${GH+a.gh}" target="_blank" rel="noopener">Source code</a>`:''}${a.t?`<span class="tag">${a.t}</span>`:''}</div></div></article>`).join('');
 $('#wip').innerHTML=wip.map(w=>`<div>${w.bf?'<span class="bf">B&amp;F</span>':`<img src="img/${w.i}.webp" alt="" style="background:#1d2416">`}<span><b>${w.n.replace('&','&amp;')}</b><span class="badge">In progress</span><p>${w.d}</p></span></div>`).join('');
 $('#sites').innerHTML=sites.map(s=>`<div class="site"><span class="mk" style="background:${s.c}">${s.m}</span><h3>${s.n}</h3><p>${s.d}</p>${s.u?`<a href="https://${s.u}" target="_blank" rel="noopener">${s.u} ↗</a>`:''}</div>`).join('');
 
-/* ---------- the playground ---------- */
-const play=$('#play'), me=$('#me');
-const icons=['arrow_flow','fluffy_merge','sort_sphere','last_delivery','studysnap','lexiloop','fitroll','one_room','glassform','bill_estimator','zlogo','bf'];
-const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
-let W=0,H=0,R=30,pw=0,cols=[];
-const bodies=icons.map((k,i)=>{
-  const el=document.createElement('div');el.className='ico';
-  el.innerHTML=k==='bf'?'<span class="bf">B&amp;F</span>':`<img src="img/${k==='zlogo'?'zlogo':'icon_'+k}.webp" alt="" draggable="false">`;
-  if(k==='zlogo')el.style.background='#1d2416';
-  play.appendChild(el);
-  return {el,x:0,y:0,vx:0,vy:0,a:0,va:0,held:false,i};
-});
-function measure(){
-  W=play.clientWidth;H=play.clientHeight;
-  R=Math.max(24,Math.min(42,W/26));
-  pw=Math.min(H*1.02,W*(W<600?.72:.62));
-  me.style.width=pw+'px';
-  const cx=W/2;
-  cols=[{x:cx,y:H-pw*.58,r:pw*.23},{x:cx,y:H+pw*.35,r:pw*.63}];
-  bodies.forEach(b=>{b.el.style.width=b.el.style.height=R*2+'px';b.x=Math.min(Math.max(b.x,R),W-R);b.y=Math.min(b.y,H-14-R)});
-}
-function place(){
-  bodies.forEach((b,i)=>{
-    const left=i%2===0, slot=Math.floor(i/2);
-    const side=left?R+slot*(W*.33/6):W-R-slot*(W*.33/6);
-    b.x=side+(Math.random()-.5)*R;
-    b.y=reduce?H-14-R-(slot%2)*R*2:-R*2-i*R*1.6;
-    b.vx=(Math.random()-.5)*60;b.vy=0;b.a=(Math.random()-.5)*40;b.va=0;
-  });
-}
-const ro=new ResizeObserver(()=>measure());ro.observe(play);
-measure();place();
-
-const G=2200, floor=()=>H-14;
-function step(dt){
-  for(const b of bodies){
-    if(b.held)continue;
-    b.vy+=G*dt;b.x+=b.vx*dt;b.y+=b.vy*dt;b.a+=b.va*dt;b.va*=.985;
-    if(b.y>floor()-R){b.y=floor()-R;if(b.vy>0)b.vy*=-.32;b.vx*=.9;b.va=b.vx/R*57}
-    if(b.x<R){b.x=R;b.vx=Math.abs(b.vx)*.5}
-    if(b.x>W-R){b.x=W-R;b.vx=-Math.abs(b.vx)*.5}
-    for(const c of cols){
-      const dx=b.x-c.x,dy=b.y-c.y,d=Math.hypot(dx,dy),m=R+c.r;
-      if(d<m&&d>0){const nx=dx/d,ny=dy/d;b.x=c.x+nx*m;b.y=c.y+ny*m;const vn=b.vx*nx+b.vy*ny;if(vn<0){b.vx-=1.35*vn*nx;b.vy-=1.35*vn*ny}b.vx*=.98;b.va+=nx*20}
-    }
-  }
-  for(let i=0;i<bodies.length;i++)for(let j=i+1;j<bodies.length;j++){
-    const a=bodies[i],b=bodies[j],dx=b.x-a.x,dy=b.y-a.y,d=Math.hypot(dx,dy),m=R*2;
-    if(d<m&&d>0){
-      const nx=dx/d,ny=dy/d,o=(m-d)/2;
-      const wa=a.held?0:(b.held?2:1), wb=b.held?0:(a.held?2:1);
-      a.x-=nx*o*wa;a.y-=ny*o*wa;b.x+=nx*o*wb;b.y+=ny*o*wb;
-      const rv=(b.vx-a.vx)*nx+(b.vy-a.vy)*ny;
-      if(rv<0){const k=-1.3*rv/2;if(!a.held){a.vx-=k*nx;a.vy-=k*ny}if(!b.held){b.vx+=k*nx;b.vy+=k*ny}}
-    }
-  }
-}
-function draw(){for(const b of bodies)b.el.style.transform=`translate(${b.x-R}px,${b.y-R}px) rotate(${b.a}deg)`}
-
-let last=0,running=true,raf=0;
-function loop(t){
-  const dt=Math.min(.033,(t-(last||t))/1000);last=t;
-  for(let s=0;s<3;s++)step(dt/3);
-  draw();raf=requestAnimationFrame(loop);
-}
-const io=new IntersectionObserver(e=>{const v=e[0].isIntersecting;if(v&&!running){running=true;last=0;raf=requestAnimationFrame(loop)}else if(!v&&running){running=false;cancelAnimationFrame(raf)}});
-io.observe(play);
-raf=requestAnimationFrame(loop);
-
-/* drag and throw */
-bodies.forEach(b=>{
-  let px=0,py=0,pt=0;
-  b.el.addEventListener('pointerdown',e=>{
-    b.el.setPointerCapture(e.pointerId);b.held=true;b.el.classList.add('held');
-    const r=play.getBoundingClientRect();px=e.clientX-r.left;py=e.clientY-r.top;pt=performance.now();b.vx=b.vy=0;
-  });
-  b.el.addEventListener('pointermove',e=>{
-    if(!b.held)return;
-    const r=play.getBoundingClientRect(),x=e.clientX-r.left,y=e.clientY-r.top,now=performance.now(),dt=Math.max(8,now-pt)/1000;
-    b.vx=b.vx*.4+(x-px)/dt*.6;b.vy=b.vy*.4+(y-py)/dt*.6;
-    b.x=Math.min(Math.max(x,R),W-R);b.y=Math.min(y,floor()-R);px=x;py=y;pt=now;b.va=b.vx/R*20;
-  });
-  const end=()=>{if(!b.held)return;b.held=false;b.el.classList.remove('held');const sp=Math.hypot(b.vx,b.vy),mx=2600;if(sp>mx){b.vx*=mx/sp;b.vy*=mx/sp}};
-  b.el.addEventListener('pointerup',end);b.el.addEventListener('pointercancel',end);
-});
-$('#shake').addEventListener('click',()=>{for(const b of bodies){if(b.held)continue;b.vy=-(900+Math.random()*700);b.vx=(Math.random()-.5)*900;b.va=(Math.random()-.5)*600}});
+/* ---------- hero icons: two tidy columns either side of the portrait ---------- */
+const ring=[
+ ['arrow_flow',9,30],['fluffy_merge',20,20],['sort_sphere',9,56],['last_delivery',20,46],['studysnap',9,82],['lexiloop',20,72],
+ ['fitroll',80,20],['one_room',91,30],['glassform',80,46],['bill_estimator',91,56],['zlogo',80,72],['bf',91,82]
+];
+const nameOf=k=>({zlogo:'Zombie Outbreak',bf:'Build & Fix'}[k]||(apps.find(a=>a.i===k)||{}).n||k);
+$('#icons').innerHTML=ring.map(([k,x,y],i)=>{
+  const inner=k==='bf'?'<span class="bf">B&amp;F</span>':`<img src="img/${k==='zlogo'?'zlogo':'icon_'+k}.webp" alt="">`;
+  const href=(k==='zlogo'||k==='bf')?'#wip':'#app-'+k;
+  const n=nameOf(k).replace('&','&amp;');
+  return `<span class="icowrap" style="left:${x}%;top:${y}%;--i:${i}"><a class="ico" href="${href}" aria-label="${n}"${k==='zlogo'?' style="background:#1d2416"':''}>${inner}</a><span class="tip">${n}</span></span>`;
+}).join('');
 }
 </script>
 </body>
