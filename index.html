@@ -86,7 +86,7 @@ nav ul a:hover{text-decoration:underline;text-underline-offset:5px}
 .links a{text-decoration:none;color:var(--link);min-height:32px;display:inline-flex;align-items:center}
 .links a:hover{text-decoration:underline}
 .links .tag{color:var(--muted);font-weight:500}
-.newh{display:flex;flex-wrap:wrap;align-items:baseline;gap:6px 12px;margin:48px 0 18px}.newh h3{flex:none;white-space:nowrap;font:800 clamp(22px,2.4vw,28px)/1.1 Outfit,sans-serif;letter-spacing:-.5px}.newh span{color:var(--muted);font-size:15px}.apps.new5{grid-template-columns:repeat(5,minmax(0,1fr))}
+.newh{display:flex;flex-wrap:wrap;align-items:baseline;gap:6px 12px;margin:48px 0 18px}.newh h3{flex:none;white-space:nowrap;font:800 clamp(22px,2.4vw,28px)/1.1 Outfit,sans-serif;letter-spacing:-.5px}.newh span{color:var(--muted);font-size:15px}.apps.new5{grid-template-columns:repeat(4,minmax(0,1fr))}
 .wip{margin-top:22px;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
 .wip div{display:flex;gap:16px;align-items:center;padding:16px 18px;border-radius:20px;border:1.5px dashed var(--line)}
 .wip img,.wip .bf{width:56px;height:56px;border-radius:23%;flex:none}
@@ -166,7 +166,7 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px 2
 
 <section class="strip band" style="padding-block:34px" aria-label="At a glance">
   <div class="nums">
-    <div><b>24+</b><span>projects shipped</span></div>
+    <div><b>26+</b><span>projects shipped</span></div>
     <div><b>6</b><span>apps on the App Store</span></div>
     <div><b>5</b><span>websites built</span></div>
     <div><b>5,200+</b><span>puzzle levels, all solver-checked</span></div>
@@ -180,7 +180,7 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px 2
       <p>Mostly Flutter, some native Swift. Games, a language app, a workout app and small tools for everyday problems. Several are open source.</p>
     </div>
     <div class="apps" id="apps"></div>
-    <div class="newh"><h3>New games</h3><span>Built this month, native Swift and Flutter. App Store release coming soon.</span></div>
+    <div class="newh"><h3>New games &amp; apps</h3><span>Built this month in Swift, Flutter and Unity. App Store release coming soon.</span></div>
     <div class="apps new5" id="newapps"></div>
     <div class="wip" id="wip"></div>
   </div>
@@ -251,6 +251,8 @@ const newApps=[
  {n:'Bus Rush',k:'Traffic puzzle',i:'bus_rush',s:'busrush_1',d:'Clear the bus lot, fill the station bays and keep riders moving. 500 levels plus an endless mode.',gh:'BUS-TRAFFIC-PUZZLE',t:'Swift · SpriteKit'},
  {n:'Screw Word Quest',k:'Word puzzle',i:'screw_word_quest',s:'screw_1',d:'Every screw holds a letter. Unscrew them in the right order to spell words and drop the planks. 100 levels.',gh:'SCREW-WORDS-PUZZLE',t:'Swift · SwiftUI'},
  {n:'Slither Out',k:'Snake escape puzzle',i:'slither_out',s:'slither_1',d:'Tap a snake and it slides the way its head points. Free them all in the right order. 100 machine-verified levels.',gh:'SLITCHER-OUT',t:'Flutter'},
+ {n:'Strawberry Ice Cream World',k:'Kids 3D game',i:'strawberry_ice_cream',s:'strawberry_1',d:'Pick, slice, blend and churn your own 3D ice cream. Six play areas and 30 levels, with no ads, fully offline.',gh:'Strawberry-Ice-Cream-Puzzle',t:'Flutter · Unity 6'},
+ {n:'ColorJoy',k:'Coloring book',i:'color_joy',s:'colorjoy_1',d:'Color by number, mandalas, pixel art and free drawing. 100 pictures and 7 ways to play, offline with no ads.',gh:'ColorJoy',t:'Swift · SwiftUI'},
  {n:'Snake Arena',k:'Arcade game',i:'snake_arena',s:'snake_1',d:'Neon snake survival against smart offline AI rivals. 5 modes, 30 skins and 8 arenas, smooth at 120 Hz.',pl:'https://sameer348.github.io/SNAKE-ARENA/play/',gh:'SNAKE-ARENA',t:'Flutter'}
 ];
 const wip=[
