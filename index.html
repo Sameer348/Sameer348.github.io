@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Sameer Tahir</title>
-<meta name="description" content="Sameer Tahir, Flutter and iOS developer in Haripur, Pakistan. Apps, games and websites built end to end.">
+<meta name="description" content="Sameer Tahir, Flutter and iOS game developer in Haripur, Pakistan. Puzzle, arcade and kids games built end to end.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@500;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
@@ -15,7 +15,7 @@
    COLOUR warm stone hero (#F5F2ED), ink #151413, white ground, deep green #0E7C66 for actions and the contact band
    TYPE Outfit 800 display + Inter text
    LAYOUT laptop: name and intro across the top of the band, stage full width beneath; phone: portrait with icons in a grid under it */
-:root{color-scheme:light dark;--bg:light-dark(#ffffff,#131211);--ink:light-dark(#151413,#f3efe9);--muted:light-dark(#5f5a55,#b3aca4);--soft:light-dark(#f6f2ec,#1d1b19);--line:light-dark(#e7e1d8,#2c2926);--cream:light-dark(#F5F2ED,#171a19);--green:#0E7C66;--link:light-dark(#0E7C66,#4FD1AD);--tint:light-dark(#E2F1EC,#1d2b27);--dark:#151413}
+:root{color-scheme:light dark;--bg:light-dark(#FFFAFC,#120B1C);--ink:light-dark(#1D1029,#F6EEFB);--muted:light-dark(#6B5A78,#B9A8C7);--soft:light-dark(#F8F1FA,#1C1229);--line:light-dark(#EBDDF0,#2E2140);--cream:#1E1234;--green:#FF3D7F;--link:light-dark(#D81B66,#FF6FA3);--tint:light-dark(#FFE3EE,#3A1630);--dark:#140A22;--sun:#FFC83D;--mint:#2EE6A6}
 :root[data-theme=light]{color-scheme:light}
 :root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
@@ -86,7 +86,7 @@ nav ul a:hover{text-decoration:underline;text-underline-offset:5px}
 .links a{text-decoration:none;color:var(--link);min-height:32px;display:inline-flex;align-items:center}
 .links a:hover{text-decoration:underline}
 .links .tag{color:var(--muted);font-weight:500}
-.newh{display:flex;flex-wrap:wrap;align-items:baseline;gap:6px 12px;margin:48px 0 18px}.newh h3{flex:none;white-space:nowrap;font:800 clamp(22px,2.4vw,28px)/1.1 Outfit,sans-serif;letter-spacing:-.5px}.newh span{color:var(--muted);font-size:15px}.apps.new5{grid-template-columns:repeat(4,minmax(0,1fr))}
+.newh{display:flex;flex-wrap:wrap;align-items:baseline;gap:6px 12px;margin:48px 0 18px}.newh h3{flex:none;white-space:nowrap;font:800 clamp(22px,2.4vw,28px)/1.1 Outfit,sans-serif;letter-spacing:-.5px}.newh span{color:var(--muted);font-size:15px}.apps.new5{grid-template-columns:repeat(3,minmax(0,1fr))}
 .wip{margin-top:22px;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
 .wip div{display:flex;gap:16px;align-items:center;padding:16px 18px;border-radius:20px;border:1.5px dashed var(--line)}
 .wip img,.wip .bf{width:56px;height:56px;border-radius:23%;flex:none}
@@ -133,6 +133,27 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px 2
 @media(max-width:600px){nav ul{gap:2px 16px;font-size:15px}.apps{gap:12px}.card .bd{padding:12px}.card p{font-size:14px}.sites{grid-template-columns:minmax(0,1fr)}.sites .site:last-child{grid-column:auto}.play{border-radius:20px 20px 0 0}}
 @media(max-width:420px){.apps,.apps.new5{grid-template-columns:minmax(0,1fr)}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.btn,.ico{transition:none}.icowrap>.ico{animation:none}}
+
+/* ---------- Arcade Berry theme ---------- */
+.hero{background:radial-gradient(60% 80% at 85% 0%,#5B1F6E 0%,transparent 60%),radial-gradient(50% 70% at 5% 20%,#3B1A5E 0%,transparent 60%),#1E1234;color:#F6EEFB}
+.hero h1{color:#fff}.hero h1::after{content:"";display:block;width:84px;height:8px;margin-top:14px;border-radius:99px;background:linear-gradient(90deg,#FF3D7F,#FFC83D,#2EE6A6)}
+.hero .lead{color:#D9C8E6}
+.hero nav a,.hero .logo{color:#F6EEFB}
+.hero .btn.line{color:#fff;border-color:rgba(255,255,255,.35)}.hero .btn.line:hover{border-color:#fff}
+.btn.dark{background:#FF3D7F;border-color:#FF3D7F;color:#fff;box-shadow:0 8px 22px rgba(255,61,127,.35)}
+.logo i{background:linear-gradient(135deg,#FF3D7F,#FFC83D)}
+.stage{background:radial-gradient(42% 70% at 50% 62%,rgba(255,61,127,.35) 0%,transparent 70%),linear-gradient(180deg,#2D1A4A 0%,#3A1D52 100%)}
+.stage::before{border-color:rgba(255,255,255,.1);box-shadow:0 0 0 70px rgba(255,200,61,.05)}
+.me{filter:drop-shadow(0 18px 34px rgba(0,0,0,.45))}
+.cap{color:#fff;background:rgba(20,10,34,.6)}
+.strip{background:#140A22}
+.nums b{color:var(--sun)}.nums div:nth-child(2) b{color:#FF6FA3}.nums div:nth-child(3) b{color:var(--mint)}
+.nums span{color:#CDBBDB}
+.card{transition:transform .2s,box-shadow .2s}.card:hover{transform:translateY(-4px);box-shadow:0 16px 34px light-dark(rgba(120,40,110,.14),rgba(0,0,0,.5))}
+.newh h3{background:linear-gradient(90deg,#FF3D7F,#B23CFF);-webkit-background-clip:text;background-clip:text;color:transparent}
+.contact{background:linear-gradient(120deg,#D81B66 0%,#8E2BB8 100%)}
+footer{background:#140A22;color:#CDBBDB}
+@media(max-width:760px){.icons{background:rgba(20,10,34,.55)}}
 </style>
 </head>
 <body>
@@ -141,8 +162,7 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px 2
   <nav aria-label="Main">
     <a class="logo" href="#top"><i>S</i>Sameer Tahir</a>
     <ul>
-      <li><a href="#work">Apps</a></li>
-      <li><a href="#web">Websites</a></li>
+      <li><a href="#work">Games</a></li>
       <li><a href="#about">About</a></li>
       <li><a href="#contact">Contact</a></li>
     </ul>
@@ -150,9 +170,9 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px 2
   <div class="top">
     <h1>Sameer<br>Tahir</h1>
     <div>
-      <p class="lead">Flutter and iOS developer in Haripur, Pakistan. I build apps, games and websites the whole way, from the first rough prototype to the screenshots and the store listing.</p>
+      <p class="lead">Flutter and iOS developer in Haripur, Pakistan. I build mobile games the whole way, from the first rough prototype to the screenshots and the store listing.</p>
       <div class="ctas">
-        <a class="btn dark" href="#work">See my apps</a>
+        <a class="btn dark" href="#work">See my games</a>
         <a class="btn line" href="#contact">Hire me</a>
       </div>
     </div>
@@ -160,15 +180,15 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px 2
   <div class="stage" id="stage">
     <img class="me" src="img/sameer.webp" alt="Portrait of Sameer Tahir">
     <div class="icons" id="icons" aria-label="My apps"></div>
-    <p class="cap">12 apps &amp; games, built from scratch</p>
+    <p class="cap">12 games, built from scratch</p>
   </div>
 </header>
 
 <section class="strip band" style="padding-block:34px" aria-label="At a glance">
   <div class="nums">
-    <div><b>26+</b><span>projects shipped</span></div>
-    <div><b>6</b><span>apps on the App Store</span></div>
-    <div><b>5</b><span>websites built</span></div>
+    <div><b>15+</b><span>games built</span></div>
+    <div><b>4</b><span>games on the App Store</span></div>
+    <div><b>3</b><span>engines: Flutter, SpriteKit, Unity</span></div>
     <div><b>5,200+</b><span>puzzle levels, all solver-checked</span></div>
   </div>
 </section>
@@ -176,23 +196,13 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px 2
 <section class="band" id="work">
   <div class="wrap">
     <div class="head">
-      <h2>Apps and games</h2>
-      <p>Mostly Flutter, some native Swift. Games, a language app, a workout app and small tools for everyday problems. Several are open source.</p>
+      <h2>Games</h2>
+      <p>Puzzle, arcade, action and kids games in Flutter, native Swift and Unity. Several are open source.</p>
     </div>
     <div class="apps" id="apps"></div>
-    <div class="newh"><h3>New games &amp; apps</h3><span>Built this month in Swift, Flutter and Unity. App Store release coming soon.</span></div>
+    <div class="newh"><h3>New games</h3><span>Built this month in Swift, Flutter and Unity. App Store release coming soon.</span></div>
     <div class="apps new5" id="newapps"></div>
     <div class="wip" id="wip"></div>
-  </div>
-</section>
-
-<section class="band webband" id="web">
-  <div class="wrap">
-    <div class="head">
-      <h2>Websites and web tools</h2>
-      <p>Fast static sites and PHP tools that run on ordinary shared hosting like Hostinger, no server setup needed.</p>
-    </div>
-    <div class="sites" id="sites"></div>
   </div>
 </section>
 
@@ -201,7 +211,7 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px 2
     <div class="about">
       <h2>One developer, the whole product</h2>
       <p>I like building small, polished software. I usually take a project from idea to launch myself: the design, the code, the art pipeline, the store screenshots and the listing copy. When something turns out to be useful to other developers, I put the code on GitHub.</p>
-      <div class="stack"><span>Flutter</span><span>Dart</span><span>Swift</span><span>SpriteKit</span><span>SwiftUI · WidgetKit</span><span>Kotlin</span><span>Flame</span><span>Firebase</span><span>PHP</span><span>MySQL</span><span>HTML · CSS · JS</span></div>
+      <div class="stack"><span>Flutter</span><span>Dart</span><span>Swift</span><span>SpriteKit</span><span>SwiftUI</span><span>Flame</span><span>Unity</span><span>Firebase</span></div>
     </div>
     <div class="steps">
       <div class="step"><i><svg viewBox="0 0 24 24"><path d="M9 18h6M10 21h4M12 3a6 6 0 0 0-3.5 10.9c.6.5 1 1.2 1 2.1h5c0-.9.4-1.6 1-2.1A6 6 0 0 0 12 3z"/></svg></i><div><h3>Prototype</h3><p>A rough playable version in days, so the idea is tested before it is polished.</p></div></div>
@@ -215,7 +225,7 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px 2
 <section class="band contact" id="contact">
   <div class="wrap">
     <div>
-      <h2>Got an app in mind?</h2>
+      <h2>Got a game in mind?</h2>
       <p>I'm open to freelance projects and full-time roles, remote or in Pakistan. Message me and tell me what you want to build.</p>
     </div>
     <div class="ways">
@@ -227,7 +237,7 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px 2
   </div>
 </section>
 
-<footer><div class="wrap"><span>© 2026 Sameer Tahir · Haripur, Pakistan</span><span>Flutter · iOS · Web</span></div></footer>
+<footer><div class="wrap"><span>© 2026 Sameer Tahir · Haripur, Pakistan</span><span>Flutter · iOS · Games</span></div></footer>
 
 <script>
 {
@@ -238,13 +248,8 @@ const apps=[
  {n:'Sort Sphere',k:'Ball sort puzzle',i:'sort_sphere',s:'sort_1',d:'2,000 levels, and a built-in solver checks that every one of them can be finished.',as:'6835548765',gh:'Premium-Ball-Sort'},
  {n:'Arrow Escape',k:'Tap puzzle',i:'arrow_escape',s:'escape_1',d:'Tap an arrow to slide it off the board, if its path is clear. 1,000 levels in 10 worlds, a daily puzzle and 3 lives. Offline, no ads.',gh:'ARROW-ESCAPE-PUZZLE-GAME',t:'iPhone · iPad'},
  {n:'Prism Pour',k:'Water sort puzzle',i:'prism_pour',s:'prism_1',d:'Pour colours between glass bottles until each holds one. 1,000 solver-checked levels, hidden colours and mini vials. No ads.',gh:'WATER-SORT-PUZZLE-GAME',t:'iPhone · iPad'},
- {n:'Lexiloop',k:'Language learning',i:'lexiloop',s:'lexiloop_1',d:'Seven languages, flashcards that bring hard words back sooner, an AI tutor and a 60-second Speed Round.',as:'6834383524'},
- {n:'FitRoll',k:'Workout & fitness',i:'fitroll',s:'fitroll_1',d:'Roll the workout dice for a fresh set, or log gym sets with a rest timer. 120+ exercise animations.',as:'6813967299',gh:'fitroll'},
  {n:'The Last Delivery',k:'Action game',i:'last_delivery',s:'delivery',d:'A top-down cyberpunk bike-courier game. Beat the clock through traffic and storms in a rain-soaked city.',t:'iPhone · iPad · Android'},
- {n:'StudySnap',k:'AI study companion',i:'studysnap',s:'studysnap',d:'Turns textbook photos, handwritten notes and PDFs into explanations, quizzes and flashcards.',t:'Flutter · AI'},
- {n:'One Room',k:'Escape room',i:'one_room',s:'oneroom',d:'A hand-crafted escape-room puzzle. Inspect objects, decode symbols, crack the locks.',as:'6844264180',gh:'One-Room-IOS-Puzzle',t:'Swift · SpriteKit'},
- {n:'Glassform',k:'Home Screen widgets',i:'glassform',s:'glassform',d:'Design glassmorphism widgets from 35 starting points, native on each platform.',gh:'Glassmorphism-Widget',t:'Flutter · WidgetKit'},
- {n:'Bill Estimator',k:'Utility · Pakistan',i:'bill_estimator',s:'bill',d:'Works out a monthly electricity bill in Pakistan, slab by slab. Offline, in English and Urdu.',gh:'Electricity-Bill-Estimator',t:'Flutter'}
+ {n:'One Room',k:'Escape room',i:'one_room',s:'oneroom',d:'A hand-crafted escape-room puzzle. Inspect objects, decode symbols, crack the locks.',as:'6844264180',gh:'One-Room-IOS-Puzzle',t:'Swift · SpriteKit'}
 ];
 const newApps=[
  {n:'Bus Color Jam',k:'Bus sorting puzzle',i:'bus_color_jam',s:'buscolor_1',d:'Drive buses out of a jammed lot so passengers board by colour. 100 solver-checked levels, built natively in SwiftUI.',gh:'BUS-COLOR-JAM',t:'Swift · SwiftUI'},
@@ -252,31 +257,22 @@ const newApps=[
  {n:'Screw Word Quest',k:'Word puzzle',i:'screw_word_quest',s:'screw_1',d:'Every screw holds a letter. Unscrew them in the right order to spell words and drop the planks. 100 levels.',gh:'SCREW-WORDS-PUZZLE',t:'Swift · SwiftUI'},
  {n:'Slither Out',k:'Snake escape puzzle',i:'slither_out',s:'slither_1',d:'Tap a snake and it slides the way its head points. Free them all in the right order. 100 machine-verified levels.',gh:'SLITCHER-OUT',t:'Flutter'},
  {n:'Strawberry Ice Cream World',k:'Kids 3D game',i:'strawberry_ice_cream',s:'strawberry_1',d:'Pick, slice, blend and churn your own 3D ice cream. Six play areas and 30 levels, with no ads, fully offline.',gh:'Strawberry-Ice-Cream-Puzzle',t:'Flutter · Unity 6'},
- {n:'ColorJoy',k:'Coloring book',i:'color_joy',s:'colorjoy_1',d:'Color by number, mandalas, pixel art and free drawing. 100 pictures and 7 ways to play, offline with no ads.',gh:'ColorJoy',t:'Swift · SwiftUI'},
  {n:'Snake Arena',k:'Arcade game',i:'snake_arena',s:'snake_1',d:'Neon snake survival against smart offline AI rivals. 5 modes, 30 skins and 8 arenas, smooth at 120 Hz.',pl:'https://sameer348.github.io/SNAKE-ARENA/play/',gh:'SNAKE-ARENA',t:'Flutter'}
 ];
 const wip=[
  {n:'Zombie Outbreak: Survival',i:'zlogo',d:'Top-down zombie shooter in Flutter and Flame, with an atlas-based sprite pipeline.'},
  {n:'Build & Fix: Construction Town',bf:1,d:'A family-friendly 3D construction game built entirely in Flutter. Offline, no ads.'}
 ];
-const sites=[
- {n:'PDFNova',m:'PDF',c:'#d21f45',d:'Merge, split, compress, protect and convert PDFs. Plain PHP 8 and MySQL, runs on shared hosting.'},
- {n:'HiveSpark',m:'HS',c:'#5b6cf0',d:'Marketing site for a digital studio. Static HTML, CSS and JavaScript.',u:'hivespark.tech'},
- {n:'Libaas Mahal Traders',m:'LM',c:'#b8860b',d:'Company website with a small PHP contact form.',u:'libaasmahal.online'},
- {n:'DeepSemicon',m:'DS',c:'#1f6feb',d:'Company site with contact form and privacy policy.',u:'deepsemicon.online'},
- {n:'Thennmini Labs',m:'TL',c:'#2a9d8f',d:'Website for a software studio.',u:'thennmininaturals.online'}
-];
 const $=s=>document.querySelector(s);
 const card=a=>`<article class="card" id="app-${a.i}"><div class="shot"><img src="img/${a.s}.webp" alt="${a.n} screenshot" loading="lazy"></div><div class="bd"><div class="nm"><img src="img/icon_${a.i}.webp" alt=""><div><h3>${a.n}</h3><div class="kind">${a.k}</div></div></div><p>${a.d}</p><div class="links">${a.as?`<a href="${AS+a.as}" target="_blank" rel="noopener">App Store</a>`:''}${a.pl?`<a href="${a.pl}" target="_blank" rel="noopener">Play in browser</a>`:''}${a.gh?`<a href="${GH+a.gh}" target="_blank" rel="noopener">Source code</a>`:''}${a.t?`<span class="tag">${a.t}</span>`:''}</div></div></article>`;
 $('#apps').innerHTML=apps.map(card).join('');
 $('#newapps').innerHTML=newApps.map(card).join('');
 $('#wip').innerHTML=wip.map(w=>`<div>${w.bf?'<span class="bf">B&amp;F</span>':`<img src="img/${w.i}.webp" alt="" style="background:#1d2416">`}<span><b>${w.n.replace('&','&amp;')}</b><span class="badge">In progress</span><p>${w.d}</p></span></div>`).join('');
-$('#sites').innerHTML=sites.map(s=>`<div class="site"><span class="mk" style="background:${s.c}">${s.m}</span><h3>${s.n}</h3><p>${s.d}</p>${s.u?`<a href="https://${s.u}" target="_blank" rel="noopener">${s.u} ↗</a>`:''}</div>`).join('');
 
 /* ---------- hero icons: two tidy columns either side of the portrait ---------- */
 const ring=[
- ['arrow_flow',9,30],['fluffy_merge',20,20],['sort_sphere',9,56],['last_delivery',20,46],['studysnap',9,82],['lexiloop',20,72],
- ['fitroll',80,20],['one_room',91,30],['arrow_escape',80,46],['prism_pour',91,56],['zlogo',80,72],['bf',91,82]
+ ['arrow_flow',9,30],['fluffy_merge',20,20],['sort_sphere',9,56],['last_delivery',20,46],['bus_color_jam',9,82],['slither_out',20,72],
+ ['snake_arena',80,20],['one_room',91,30],['arrow_escape',80,46],['prism_pour',91,56],['zlogo',80,72],['bf',91,82]
 ];
 const nameOf=k=>({zlogo:'Zombie Outbreak',bf:'Build & Fix'}[k]||([...apps,...newApps].find(a=>a.i===k)||{}).n||k);
 $('#icons').innerHTML=ring.map(([k,x,y],i)=>{
