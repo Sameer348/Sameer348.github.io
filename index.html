@@ -15,7 +15,7 @@
    COLOUR warm stone hero (#F5F2ED), ink #151413, white ground, deep green #0E7C66 for actions and the contact band
    TYPE Outfit 800 display + Inter text
    LAYOUT laptop: name and intro across the top of the band, stage full width beneath; phone: portrait with icons in a grid under it */
-:root{color-scheme:light dark;--bg:light-dark(#FFFAFC,#120B1C);--ink:light-dark(#1D1029,#F6EEFB);--muted:light-dark(#6B5A78,#B9A8C7);--soft:light-dark(#F8F1FA,#1C1229);--line:light-dark(#EBDDF0,#2E2140);--cream:#1E1234;--green:#FF3D7F;--link:light-dark(#D81B66,#FF6FA3);--tint:light-dark(#FFE3EE,#3A1630);--dark:#140A22;--sun:#FFC83D;--mint:#2EE6A6}
+:root{color-scheme:light dark;--bg:light-dark(#F7F4EE,#121110);--ink:light-dark(#141414,#F2EFE8);--muted:light-dark(#5C5852,#AAA59C);--soft:light-dark(#EFEBE3,#1C1B19);--line:light-dark(#E0DAD0,#2B2926);--cream:#141414;--green:#141414;--link:light-dark(#141414,#FFD23F);--tint:light-dark(#FFF1B8,#3A3215);--dark:#141414;--sun:#FFD23F}
 :root[data-theme=light]{color-scheme:light}
 :root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
@@ -134,34 +134,35 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px 2
 @media(max-width:420px){.apps,.apps.new5{grid-template-columns:minmax(0,1fr)}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.btn,.ico{transition:none}.icowrap>.ico{animation:none}}
 
-/* ---------- Arcade Berry theme ---------- */
-.hero{background:radial-gradient(60% 80% at 85% 0%,#5B1F6E 0%,transparent 60%),radial-gradient(50% 70% at 5% 20%,#3B1A5E 0%,transparent 60%),#1E1234;color:#F6EEFB}
-.hero h1{color:#fff}.hero h1::after{content:"";display:block;width:84px;height:8px;margin-top:14px;border-radius:99px;background:linear-gradient(90deg,#FF3D7F,#FFC83D,#2EE6A6)}
-.hero .lead{color:#D9C8E6}
-.hero nav a,.hero .logo{color:#F6EEFB}
+/* ---------- Studio theme: flat, no gradients ---------- */
+.hero{background:#141414;color:#F2EFE8}
+.hero h1{color:#fff}.hero h1::after{content:"";display:block;width:72px;height:8px;margin-top:16px;background:#FFD23F}
+.hero .lead{color:#BDB8AF}
+.hero nav a,.hero .logo{color:#F2EFE8}
+.btn.dark{background:#FFD23F;border-color:#FFD23F;color:#141414;box-shadow:none}
+.btn.dark:hover{background:#fff;border-color:#fff}
 .hero .btn.line{color:#fff;border-color:rgba(255,255,255,.35)}.hero .btn.line:hover{border-color:#fff}
-.btn.dark{background:#FF3D7F;border-color:#FF3D7F;color:#fff;box-shadow:0 8px 22px rgba(255,61,127,.35)}
-.logo i{background:linear-gradient(135deg,#FF3D7F,#FFC83D)}
-.stage{background:radial-gradient(42% 70% at 50% 62%,rgba(255,61,127,.35) 0%,transparent 70%),linear-gradient(180deg,#2D1A4A 0%,#3A1D52 100%)}
-.stage::before{border-color:rgba(255,255,255,.1);box-shadow:0 0 0 70px rgba(255,200,61,.05)}
-.me{filter:drop-shadow(0 18px 34px rgba(0,0,0,.45))}
-.cap{color:#fff;background:rgba(20,10,34,.6)}
-.strip{background:#140A22}
-.nums b{color:var(--sun)}.nums div:nth-child(2) b{color:#FF6FA3}.nums div:nth-child(3) b{color:var(--mint)}
-.nums span{color:#CDBBDB}
-.card{transition:transform .2s,box-shadow .2s}.card:hover{transform:translateY(-4px);box-shadow:0 16px 34px light-dark(rgba(120,40,110,.14),rgba(0,0,0,.5))}
-.newh h3{background:linear-gradient(90deg,#FF3D7F,#B23CFF);-webkit-background-clip:text;background-clip:text;color:transparent}
-.contact{background:linear-gradient(120deg,#D81B66 0%,#8E2BB8 100%)}
-footer{background:#140A22;color:#CDBBDB}
-@media(max-width:760px){.icons{background:rgba(20,10,34,.55)}}
-
-.card{--g1:light-dark(#FFD6E6,#4A1838);--g2:light-dark(#FFEFF5,#2A1226);background:var(--bg);border:1px solid var(--line);box-shadow:0 4px 14px light-dark(rgba(120,40,110,.06),rgba(0,0,0,.3))}
-.card:nth-child(4n+2){--g1:light-dark(#E6DAFF,#33205A);--g2:light-dark(#F5F0FF,#1E1438)}
-.card:nth-child(4n+3){--g1:light-dark(#CFF6E8,#143F35);--g2:light-dark(#EEFCF7,#0F2723)}
-.card:nth-child(4n+4){--g1:light-dark(#FFEDB8,#4A3712);--g2:light-dark(#FFF8E2,#2A2010)}
+.logo i{background:#FFD23F;color:#141414;border-radius:8px}
+.stage{background:#1F1E1C;border:1px solid #2B2926;border-bottom:0}
+.stage::before{border-color:rgba(255,255,255,.08);box-shadow:none}
+.me{filter:drop-shadow(0 18px 30px rgba(0,0,0,.4))}
+.cap{color:#141414;background:#FFD23F;font-weight:700}
+.strip{background:#FFD23F;color:#141414}
+.nums b{color:#141414}.nums span{color:#3A372F}
+.card{background:light-dark(#fff,#1C1B19);border:1px solid var(--line);border-radius:18px;box-shadow:none;transition:transform .2s,border-color .2s}
+.card:hover{transform:translateY(-3px);border-color:light-dark(#141414,#FFD23F);box-shadow:none}
+.shot{background:light-dark(#ECE7DD,#262422);padding:14px 14px 0}
+.shot img{max-width:290px;margin:0 auto;border-radius:14px 14px 0 0;box-shadow:none}
 .card h3{color:var(--ink)}
-.shot img{max-width:290px;margin:0 auto}
-.links a:not(.tag){font-weight:600}
+.links a{color:var(--ink);font-weight:700;text-decoration:underline;text-decoration-color:#FFD23F;text-decoration-thickness:3px;text-underline-offset:4px}
+.newh h3{color:var(--ink);background:none}
+.badge{background:#FFD23F;color:#141414}
+.step i{background:light-dark(#FFF1B8,#3A3215)}.step svg{stroke:light-dark(#141414,#FFD23F)}
+.contact{background:#141414}
+.ways a{background:#1F1E1C;border-color:#2B2926}.ways a:hover{border-color:#FFD23F;background:#1F1E1C}
+footer{background:#0C0C0B;color:#9C978E}
+.wip .bf,.ico .bf{background:#FFD23F;color:#141414}
+@media(max-width:760px){.icons{background:rgba(255,255,255,.06)}}
 </style>
 </head>
 <body>
