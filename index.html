@@ -205,7 +205,7 @@ footer{background:#140A22;color:#CDBBDB}
   <div class="wrap">
     <div class="head">
       <h2>Games</h2>
-      <p>Puzzle, arcade, action and kids games in Flutter, native Swift and Unity. Several are open source.</p>
+      <p>Puzzle, arcade, action and kids games in Flutter, native Swift and Unity.</p>
     </div>
     <div class="apps" id="apps"></div>
     <div class="newh"><h3>New games</h3><span>Built this month in Swift, Flutter and Unity. Most are already live on the App Store.</span></div>
@@ -273,7 +273,7 @@ const wip=[
  {n:'Build & Fix: Construction Town',bf:1,d:'A family-friendly 3D construction game built entirely in Flutter. Offline, no ads.'}
 ];
 const $=s=>document.querySelector(s);
-const card=a=>`<article class="card" id="app-${a.i}"><div class="shot"><img src="img/${a.s}.webp" alt="${a.n} screenshot" loading="lazy"></div><div class="bd"><div class="nm"><img src="img/icon_${a.i}.webp" alt=""><div><h3>${a.n}</h3><div class="kind">${a.k}</div></div></div><p>${a.d}</p><div class="links">${a.as?`<a href="${AS+a.as}" target="_blank" rel="noopener">App Store</a>`:''}${a.pl?`<a href="${a.pl}" target="_blank" rel="noopener">Play in browser</a>`:''}${a.gh?`<a href="${GH+a.gh}" target="_blank" rel="noopener">Source code</a>`:''}${a.t?`<span class="tag">${a.t}</span>`:''}</div></div></article>`;
+const card=a=>`<article class="card" id="app-${a.i}"><div class="shot"><img src="img/${a.s}.webp" alt="${a.n} screenshot" loading="lazy"></div><div class="bd"><div class="nm"><img src="img/icon_${a.i}.webp" alt=""><div><h3>${a.n}</h3><div class="kind">${a.k}</div></div></div><p>${a.d}</p><div class="links">${a.as?`<a href="${AS+a.as}" target="_blank" rel="noopener">App Store</a>`:''}${a.pl?`<a href="${a.pl}" target="_blank" rel="noopener">Play in browser</a>`:''}${a.t?`<span class="tag">${a.t}</span>`:''}</div></div></article>`;
 $('#apps').innerHTML=apps.map(card).join('');
 $('#newapps').innerHTML=newApps.map(card).join('');
 $('#wip').innerHTML=wip.map(w=>`<div>${w.bf?'<span class="bf">B&amp;F</span>':`<img src="img/${w.i}.webp" alt="" style="background:#1d2416">`}<span><b>${w.n.replace('&','&amp;')}</b><span class="badge">In progress</span><p>${w.d}</p></span></div>`).join('');
