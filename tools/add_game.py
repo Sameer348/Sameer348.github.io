@@ -63,9 +63,7 @@ def main():
         p.error(f"found only {len(desc)} characters of description in {a.listing}")
 
     shots = [Image.open(f).convert("RGB") for f in a.shots[:8]]
-    wide = shots[0].width > shots[0].height
-    entry = dict(n=a.name, k=a.kind, g=a.genre, i=a.id, s=f"shots/{a.id}_1", f=a.id, d=a.short)
-    if wide: entry["w"] = 1
+    entry = dict(n=a.name, k=a.kind, g=a.genre, i=a.id, f=a.id, d=a.short)
     if a.appstore: entry["as"] = a.appstore
     if a.apk: entry["ap"] = a.apk
     entry["nw"] = 1

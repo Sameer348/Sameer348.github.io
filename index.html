@@ -51,11 +51,12 @@ a:focus-visible,button:focus-visible{outline:3px solid var(--acc2);outline-offse
 .hero .ctas{display:flex;flex-wrap:wrap;gap:12px;margin-top:30px}
 .plat{display:flex;flex-wrap:wrap;gap:8px 22px;margin-top:30px;color:var(--muted);font-size:14px;font-weight:500}
 .plat span{display:inline-flex;align-items:center;gap:8px}.plat span::before{content:"";width:6px;height:6px;border-radius:50%;background:var(--acc)}
-.wall{position:relative;height:clamp(440px,46vw,620px);display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;transform:perspective(1600px) rotateY(-16deg) rotateX(8deg) rotateZ(5deg);mask-image:linear-gradient(transparent,#000 12%,#000 88%,transparent);-webkit-mask-image:linear-gradient(transparent,#000 12%,#000 88%,transparent);overflow:hidden}
+.wall{position:relative;height:clamp(440px,46vw,620px);display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;transform:perspective(1600px) rotateY(-16deg) rotateX(8deg) rotateZ(5deg);mask-image:linear-gradient(transparent,#000 12%,#000 88%,transparent);-webkit-mask-image:linear-gradient(transparent,#000 12%,#000 88%,transparent);overflow:hidden}
 .col{display:flex;flex-direction:column;gap:14px;animation:up 46s linear infinite}
 .col:nth-child(2){animation-duration:58s;animation-direction:reverse}.col:nth-child(3){animation-duration:52s}
 .wall:hover .col{animation-play-state:paused}
 .col a{display:block;flex:none;border-radius:16px;overflow:hidden;border:1px solid rgba(255,255,255,.1);box-shadow:0 18px 40px -12px rgba(0,0,0,.8);transition:transform .2s}
+.col img{display:block;width:100%;height:auto}
 .col a:hover{transform:scale(1.04)}
 @keyframes up{to{transform:translateY(calc(-50% - 7px))}}
 .live{display:inline-flex;align-items:center;gap:10px;margin-top:26px;padding:9px 14px;border-radius:999px;background:rgba(255,255,255,.04);border:1px solid var(--line);font-size:14px;font-weight:600;color:#D5D8DE}
@@ -109,18 +110,17 @@ a:focus-visible,button:focus-visible{outline:3px solid var(--acc2);outline-offse
 .filters button:hover{border-color:#3A3E4A;color:#fff}
 .filters button.on{background:var(--ink);border-color:var(--ink);color:#0A0B0F}
 .filters button sup{font-size:11px;opacity:.6;margin-left:3px;vertical-align:1px}
-.grid{display:grid;grid-auto-flow:dense;grid-template-columns:repeat(4,minmax(0,1fr));gap:20px}
+.grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px}
 .card{position:relative;display:flex;flex-direction:column;background:var(--panel);border:1px solid var(--line);border-radius:18px;overflow:hidden;transition:transform .2s,border-color .2s,box-shadow .2s}
 .card:hover{transform:translateY(-4px);border-color:#3A3E4A;box-shadow:0 24px 50px -24px rgba(0,0,0,.9)}
 .card[hidden]{display:none}
-.shot{background:linear-gradient(180deg,#1C1F28,#14161C);padding:18px 18px 0}
-.shot{overflow:hidden}.shot img{width:100%;max-width:280px;margin:0 auto;height:auto;aspect-ratio:560/1217;object-fit:contain;border-radius:14px 14px 0 0;transition:transform .35s cubic-bezier(.2,.8,.2,1)}
-.card:hover .shot img{transform:translateY(-6px)}
-.wide{grid-column:span 2}.wide .shot{display:grid;gap:12px;padding:18px}.wide .shot img{max-width:none;aspect-ratio:auto;border-radius:12px}.card.wide:hover .shot img{transform:none}
+.shot{overflow:hidden;background:#000}
+.shot img{display:block;width:100%;height:auto;aspect-ratio:1024/500;object-fit:cover;transition:transform .35s cubic-bezier(.23,1,.32,1)}
+@media(hover:hover){.card:hover .shot img{transform:scale(1.04)}}
 .open{text-decoration:none}.open::after{content:"";position:absolute;inset:0;z-index:1}
 .act a{position:relative;z-index:2}
 .more{font-size:13px;font-weight:700;color:var(--acc2)}
-.new{position:absolute;top:12px;left:12px;z-index:1;font:800 11px/1 Inter,sans-serif;letter-spacing:.12em;padding:6px 9px;border-radius:6px;background:var(--acc);color:#fff}
+.new{margin-left:auto;align-self:flex-start;font:800 11px/1 Inter,sans-serif;letter-spacing:.12em;padding:6px 9px;border-radius:6px;background:var(--acc);color:#fff}
 .bd{padding:16px 18px 18px;display:flex;flex-direction:column;gap:10px;flex:1;border-top:1px solid var(--line)}
 .nm{display:flex;align-items:center;gap:12px}
 .nm img{width:46px;height:46px;border-radius:12px;flex:none}
@@ -209,20 +209,11 @@ body.dv #detail{display:block}body.dv .home{display:none}
 #lb .ct{position:absolute;bottom:16px;left:0;right:0;text-align:center;font-size:14px;color:#C9CDD5}
 
 /* responsive */
-@media(max-width:1100px){.grid{grid-template-columns:repeat(3,minmax(0,1fr))}}
 @media(max-width:900px){.hero .wrap,.studio .wrap,.contact .box{grid-template-columns:minmax(0,1fr)}.wall{height:420px;transform:perspective(1200px) rotateX(10deg) rotateZ(4deg)}.dhead,.dgrid{grid-template-columns:minmax(0,1fr)}.facts{position:static}.grid{grid-template-columns:repeat(2,minmax(0,1fr))}.stats .in{grid-template-columns:repeat(2,minmax(0,1fr))}.stat:nth-child(3){border-left:0;padding-left:0}.stat:nth-child(n+3){border-top:1px solid var(--line)}.thumbs{display:flex;overflow-x:auto;scrollbar-width:none}.thumbs button{flex:0 0 150px}.nav ul li:not(.cta){display:none}}
-@media(max-width:640px){.dev{grid-template-columns:minmax(0,1fr)}.steps{grid-template-columns:minmax(0,1fr)}.grid{gap:12px}.bd{padding:14px}.shot{padding:12px 12px 0}.bd p{font-size:14px}.stat{padding:22px 14px}.stat:nth-child(odd){padding-left:0}}
+@media(max-width:640px){.dev{grid-template-columns:minmax(0,1fr)}.steps{grid-template-columns:minmax(0,1fr)}.bd{padding:14px}.bd p{font-size:14px}.stat{padding:22px 14px}.stat:nth-child(odd){padding-left:0}}
 @media(max-width:640px){
- .grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+ .grid{grid-template-columns:minmax(0,1fr);gap:16px}
  .card{border-radius:14px}.card:hover{transform:none}
- .shot{padding:8px 8px 0}.shot img{border-radius:10px 10px 0 0}
- .new{top:8px;left:8px;font-size:10px;padding:5px 7px}
- .bd{padding:10px 10px 12px;gap:7px}
- .nm{gap:8px;align-items:flex-start}.nm img{width:32px;height:32px;border-radius:8px}
- .nm h3{font-size:14.5px;line-height:1.15;overflow-wrap:anywhere}.kind{font-size:11.5px;margin-top:2px}
- .bd p{font-size:12.5px;line-height:1.45;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
- .act{flex-direction:column;align-items:stretch;gap:6px;padding-top:2px}
- .store,.ghost,.soon{justify-content:center;min-height:36px;padding:0 8px;font-size:12.5px}
  .filters{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none;width:100%}.head>div{width:100%}
  .filters button{flex:none}
  .head{margin-bottom:22px}
@@ -239,7 +230,6 @@ body.dv #detail{display:block}body.dv .home{display:none}
  #lb .pv,#lb .nx{top:auto;bottom:12px;transform:none}#lb .ct{bottom:28px}
 }
 @media(max-width:400px){.logo{font-size:15px;white-space:nowrap}.logo i{width:30px;height:30px}.logo small{font-size:9px;letter-spacing:.12em}.nav .btn{white-space:nowrap;padding:0 12px;font-size:12.5px;min-height:34px}.nav .in{gap:10px}}
-@media(max-width:340px){.grid{gap:8px}.bd{padding:9px}.nm img{display:none}.nm h3{font-size:13.5px}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.col,.ticker .tr,.live i{animation:none}.slide{transition:none}.thumbs button.on::after{transition:none}.card,.btn{transition:none}}
 </style>
 </head>
@@ -270,7 +260,7 @@ body.dv #detail{display:block}body.dv .home{display:none}
       </div>
       <span class="live"><i></i><span id="liveN">11</span> games live on the App Store</span>
     </div>
-    <div class="wall" id="wall" aria-label="Screenshots from the games"></div>
+    <div class="wall" id="wall" aria-label="Banners of the games"></div>
   </div>
 </header>
 <div class="ticker home" aria-label="All games"><div class="tr" id="ticker"></div></div>
@@ -356,32 +346,32 @@ const DROID='<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M17.6 9.5l1.8-
 const APPLE='<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M16.4 12.6c0-2.4 2-3.6 2.1-3.7-1.1-1.7-2.9-1.9-3.5-1.9-1.5-.2-2.9.9-3.7.9-.8 0-1.9-.9-3.2-.8-1.6 0-3.1 1-4 2.4-1.7 3-.4 7.4 1.2 9.8.8 1.2 1.8 2.5 3 2.4 1.2 0 1.7-.8 3.1-.8 1.5 0 1.9.8 3.2.8 1.3 0 2.1-1.2 2.9-2.4.9-1.4 1.3-2.7 1.3-2.8 0 0-2.4-1-2.4-3.9zM14 5.5c.7-.8 1.1-1.9 1-3-1 0-2.1.7-2.8 1.5-.6.7-1.2 1.8-1 2.9 1.1.1 2.1-.6 2.8-1.4z"/></svg>';
 /* g: genre key for the filter; nw: built this month */
 const games=[
- {n:"Dead Throttle",k:"Racing · Zombies",g:"arcade",i:'dead_throttle',s:"shots/dead_throttle_1",f:"dead_throttle",d:"Smash through zombie hordes, upgrade 6 vehicles and race for the last ship across 20 stages. Real 2D physics, offline.",w:1,nw:1},
- {n:"Lantern Clash",k:"Action · 1v1 fighting",g:"arcade",i:'lantern_clash',s:"shots/lantern_clash_1",f:"lantern_clash",d:"Six paper lantern fighters duel across the rooftops of Wickhaven. Story mode, quick duels and practice, fully offline.",w:1,nw:1},
- {n:'Marjan: Monsoon Run',k:'Action · Open world',g:'arcade',i:'marjan',s:'shots/marjan_1',w:1,f:'marjan',d:'An offline open-world driving game on a monsoon island. 12 story missions, 7 vehicles, day, night and rain.',nw:1},
- {n:'Orbital',k:'Education · 3D space',g:'casual',i:'orbital',s:'orbital_1',f:'orbital',d:'Fly a live 3D solar system, run gravity experiments and build your own worlds. 9 interactive lessons, fully offline.',nw:1},
- {n:'Poppy Blast Adventure',k:'Puzzle · Cube blast',g:'puzzle',i:'poppy_blast',s:'poppy_blast_1',f:'poppy_blast',d:'Tap matching cubes, build rockets and bombs, and help Poppy through 100 levels in five colourful worlds.',nw:1},
- {n:'Velvet Glow',k:'Casual · ASMR makeover',g:'casual',i:'velvet_glow',s:'velvet_glow_1',f:'velvet_glow',d:'A relaxing ASMR salon: cleanse, peel, paint and dress up. 20 makeovers, 96 styles, no timer and no way to lose.',nw:1},
- {n:'Memory Architect',k:'Puzzle · Memory',g:'puzzle',i:'memory_architect',s:'memory_architect_1',f:'memory_architect',d:'Look closely, remember every detail, then rebuild isometric homes and cities from memory. 100 levels.',nw:1},
- {n:'Ant Feast',k:'Puzzle · Pixel food',g:'puzzle',i:'ant_feast',s:'ant_feast_1',f:'ant_feast',d:'Send colourful ant colonies to munch pixel-art food, one pixel at a time. 120 levels and a daily challenge.',nw:1},
- {n:'Playvault',k:'Board & Classic · 27 games',g:'board',i:'playvault',f:'playvault',s:'playvault_1',d:'27 classic games in one app: Ludo, Chess, Sudoku, Solitaire and more. No ads, no login, no internet.',ap:'Playvault-1.0.0.apk',nw:1},
- {n:'Time Echo',k:'Puzzle · Time-loop platformer',g:'puzzle',i:'time_echo',s:'shots/time_echo_1',w:1,f:'time',d:'Record a run, rewind, and solve puzzles alongside your own past selves. 100 handcrafted levels in 5 worlds.',ap:'TimeEcho-1.0.0.apk',nw:1},
- {n:'Magma Core',k:'Puzzle · Lava flow',g:'puzzle',i:'magma_core',f:'magma',s:'magma_1',d:'Swipe to guide the magma, melt rock and ice and power ancient lava gates. 100 verified levels in 5 worlds.',ap:'MagmaCore-1.0.0.apk',nw:1},
- {n:'Hiss & Climb',k:'Board · Snakes & Ladders',g:'board',i:'hiss_climb',f:'hiss',s:'hiss_1',d:'Snakes & Ladders with themed boards, Action mode and 1–4 players on one device. Offline and ad-free.',ap:'HissAndClimb-1.0.0.apk',nw:1},
- {n:'Snake Arena',k:'Arcade · Neon survival',g:'arcade',i:'snake_arena',f:'snake',s:'snake_1',d:'Neon snake survival against smart offline AI rivals. 5 modes, 30 skins and 8 arenas, smooth at 120 Hz.',as:'6846684229',pl:'https://sameer348.github.io/SNAKE-ARENA/play/',nw:1},
- {n:'Bollywood Piano Rush',k:'Music · Rhythm',g:'music',i:'piano_rush',f:'piano',s:'piano_2',d:'Piano tiles with an Indian heart: 36 original songs, tabla and dhol beats and 5 modes. Offline, no ads.',as:'6846691620',nw:1},
- {n:'Strawberry Ice Cream World',k:'Kids · 3D',g:'kids',i:'strawberry_ice_cream',f:'strawberry',s:'strawberry_1',d:'Pick, slice, blend and churn your own 3D ice cream. Six play areas and 30 levels, no ads, fully offline.',as:'6846697294',nw:1},
- {n:'Bus Rush',k:'Puzzle · Traffic',g:'puzzle',i:'bus_rush',f:'busrush',s:'busrush_1',d:'Clear the bus lot, fill the station bays and keep riders moving. 500 levels plus an endless mode.',as:'6846704955',nw:1},
- {n:'Slither Out',k:'Puzzle · Snake escape',g:'puzzle',i:'slither_out',f:'slither',s:'slither_1',d:'Tap a snake and it slides the way its head points. Free them all in the right order. 100 verified levels.',as:'6846522287',nw:1},
- {n:'Prism Pour',k:'Puzzle · Water sort',g:'puzzle',i:'prism_pour',f:'prism',s:'prism_1',d:'Pour colours between glass bottles until each holds one. 1,000 solver-checked levels and hidden colours.',as:'6846692332'},
- {n:'Arrow Escape',k:'Puzzle · Tap',g:'puzzle',i:'arrow_escape',f:'escape',s:'escape_1',d:'Slide arrows off the board when their path is clear. 1,000 levels in 10 worlds and a daily puzzle.',as:'6846705443'},
- {n:'One Room',k:'Puzzle · Escape room',g:'puzzle',i:'one_room',f:'oneroom',s:'oneroom',d:'A hand-crafted escape room. Inspect objects, decode symbols and crack the locks to get out.',as:'6844264180'},
- {n:'Fluffy Merge',k:'Puzzle · Physics merge',g:'puzzle',i:'fluffy_merge',f:'fluffy',s:'fluffy_1',d:'Drop fluffy puffs into a jar and merge them. Twelve puffs, with all art and sound generated in code.',as:'6838861033'},
- {n:'Arrow Flow',k:'Puzzle · Logic',g:'puzzle',i:'arrow_flow',f:'arrowflow',s:'arrow_1',d:'One rule, 1,200 puzzles. Tap the arrow whose path is clear. Daily Challenge and a 2.5D Tower mode.',as:'6835534099'},
- {n:'Sort Sphere',k:'Puzzle · Ball sort',g:'puzzle',i:'sort_sphere',f:'sort',s:'sort_1',d:'2,000 levels, and a built-in solver checks that every one of them can be finished.',as:'6835548765'},
- {n:'The Last Delivery',k:'Action · Cyberpunk',g:'arcade',i:'last_delivery',f:'delivery',s:'delivery',d:'A top-down cyberpunk bike-courier game. Beat the clock through traffic and storms in a rain-soaked city.'},
- {n:'Bus Color Jam',k:'Puzzle · Bus sorting',g:'puzzle',i:'bus_color_jam',f:'buscolor',s:'buscolor_1',d:'Drive buses out of a jammed lot so passengers board by colour. 100 solver-checked levels.',nw:1},
- {n:'Screw Word Quest',k:'Puzzle · Word',g:'puzzle',i:'screw_word_quest',f:'screw',s:'screw_1',d:'Every screw holds a letter. Unscrew them in the right order to spell words and drop the planks.',nw:1}
+ {n:"Dead Throttle",k:"Racing · Zombies",g:"arcade",i:'dead_throttle',f:"dead_throttle",d:"Smash through zombie hordes, upgrade 6 vehicles and race for the last ship across 20 stages. Real 2D physics, offline.",nw:1},
+ {n:"Lantern Clash",k:"Action · 1v1 fighting",g:"arcade",i:'lantern_clash',f:"lantern_clash",d:"Six paper lantern fighters duel across the rooftops of Wickhaven. Story mode, quick duels and practice, fully offline.",nw:1},
+ {n:'Marjan: Monsoon Run',k:'Action · Open world',g:'arcade',i:'marjan',f:'marjan',d:'An offline open-world driving game on a monsoon island. 12 story missions, 7 vehicles, day, night and rain.',nw:1},
+ {n:'Orbital',k:'Education · 3D space',g:'casual',i:'orbital',f:'orbital',d:'Fly a live 3D solar system, run gravity experiments and build your own worlds. 9 interactive lessons, fully offline.',nw:1},
+ {n:'Poppy Blast Adventure',k:'Puzzle · Cube blast',g:'puzzle',i:'poppy_blast',f:'poppy_blast',d:'Tap matching cubes, build rockets and bombs, and help Poppy through 100 levels in five colourful worlds.',nw:1},
+ {n:'Velvet Glow',k:'Casual · ASMR makeover',g:'casual',i:'velvet_glow',f:'velvet_glow',d:'A relaxing ASMR salon: cleanse, peel, paint and dress up. 20 makeovers, 96 styles, no timer and no way to lose.',nw:1},
+ {n:'Memory Architect',k:'Puzzle · Memory',g:'puzzle',i:'memory_architect',f:'memory_architect',d:'Look closely, remember every detail, then rebuild isometric homes and cities from memory. 100 levels.',nw:1},
+ {n:'Ant Feast',k:'Puzzle · Pixel food',g:'puzzle',i:'ant_feast',f:'ant_feast',d:'Send colourful ant colonies to munch pixel-art food, one pixel at a time. 120 levels and a daily challenge.',nw:1},
+ {n:'Playvault',k:'Board & Classic · 27 games',g:'board',i:'playvault',f:'playvault',d:'27 classic games in one app: Ludo, Chess, Sudoku, Solitaire and more. No ads, no login, no internet.',ap:'Playvault-1.0.0.apk',nw:1},
+ {n:'Time Echo',k:'Puzzle · Time-loop platformer',g:'puzzle',i:'time_echo',f:'time',d:'Record a run, rewind, and solve puzzles alongside your own past selves. 100 handcrafted levels in 5 worlds.',ap:'TimeEcho-1.0.0.apk',nw:1},
+ {n:'Magma Core',k:'Puzzle · Lava flow',g:'puzzle',i:'magma_core',f:'magma',d:'Swipe to guide the magma, melt rock and ice and power ancient lava gates. 100 verified levels in 5 worlds.',ap:'MagmaCore-1.0.0.apk',nw:1},
+ {n:'Hiss & Climb',k:'Board · Snakes & Ladders',g:'board',i:'hiss_climb',f:'hiss',d:'Snakes & Ladders with themed boards, Action mode and 1–4 players on one device. Offline and ad-free.',ap:'HissAndClimb-1.0.0.apk',nw:1},
+ {n:'Snake Arena',k:'Arcade · Neon survival',g:'arcade',i:'snake_arena',f:'snake',d:'Neon snake survival against smart offline AI rivals. 5 modes, 30 skins and 8 arenas, smooth at 120 Hz.',as:'6846684229',pl:'https://sameer348.github.io/SNAKE-ARENA/play/',nw:1},
+ {n:'Bollywood Piano Rush',k:'Music · Rhythm',g:'music',i:'piano_rush',f:'piano',d:'Piano tiles with an Indian heart: 36 original songs, tabla and dhol beats and 5 modes. Offline, no ads.',as:'6846691620',nw:1},
+ {n:'Strawberry Ice Cream World',k:'Kids · 3D',g:'kids',i:'strawberry_ice_cream',f:'strawberry',d:'Pick, slice, blend and churn your own 3D ice cream. Six play areas and 30 levels, no ads, fully offline.',as:'6846697294',nw:1},
+ {n:'Bus Rush',k:'Puzzle · Traffic',g:'puzzle',i:'bus_rush',f:'busrush',d:'Clear the bus lot, fill the station bays and keep riders moving. 500 levels plus an endless mode.',as:'6846704955',nw:1},
+ {n:'Slither Out',k:'Puzzle · Snake escape',g:'puzzle',i:'slither_out',f:'slither',d:'Tap a snake and it slides the way its head points. Free them all in the right order. 100 verified levels.',as:'6846522287',nw:1},
+ {n:'Prism Pour',k:'Puzzle · Water sort',g:'puzzle',i:'prism_pour',f:'prism',d:'Pour colours between glass bottles until each holds one. 1,000 solver-checked levels and hidden colours.',as:'6846692332'},
+ {n:'Arrow Escape',k:'Puzzle · Tap',g:'puzzle',i:'arrow_escape',f:'escape',d:'Slide arrows off the board when their path is clear. 1,000 levels in 10 worlds and a daily puzzle.',as:'6846705443'},
+ {n:'One Room',k:'Puzzle · Escape room',g:'puzzle',i:'one_room',f:'oneroom',d:'A hand-crafted escape room. Inspect objects, decode symbols and crack the locks to get out.',as:'6844264180'},
+ {n:'Fluffy Merge',k:'Puzzle · Physics merge',g:'puzzle',i:'fluffy_merge',f:'fluffy',d:'Drop fluffy puffs into a jar and merge them. Twelve puffs, with all art and sound generated in code.',as:'6838861033'},
+ {n:'Arrow Flow',k:'Puzzle · Logic',g:'puzzle',i:'arrow_flow',f:'arrowflow',d:'One rule, 1,200 puzzles. Tap the arrow whose path is clear. Daily Challenge and a 2.5D Tower mode.',as:'6835534099'},
+ {n:'Sort Sphere',k:'Puzzle · Ball sort',g:'puzzle',i:'sort_sphere',f:'sort',d:'2,000 levels, and a built-in solver checks that every one of them can be finished.',as:'6835548765'},
+ {n:'The Last Delivery',k:'Action · Cyberpunk',g:'arcade',i:'last_delivery',f:'delivery',d:'A top-down cyberpunk bike-courier game. Beat the clock through traffic and storms in a rain-soaked city.'},
+ {n:'Bus Color Jam',k:'Puzzle · Bus sorting',g:'puzzle',i:'bus_color_jam',f:'buscolor',d:'Drive buses out of a jammed lot so passengers board by colour. 100 solver-checked levels.',nw:1},
+ {n:'Screw Word Quest',k:'Puzzle · Word',g:'puzzle',i:'screw_word_quest',f:'screw',d:'Every screw holds a letter. Unscrew them in the right order to spell words and drop the planks.',nw:1}
 ];
 /* slider: the 4 newest games, then 3 that are live on the App Store */
 const feat=games.filter(g=>g.f), fresh=feat.slice(0,4);
@@ -401,7 +391,7 @@ $('#builtN').textContent=games.length+dev.length;$('#liveN').textContent=$('#liv
 /* cards */
 const go=k=>'#/game/'+k;
 const btns=a=>`${a.as?`<a class="store" href="${AS+a.as}" target="_blank" rel="noopener">${APPLE}App Store</a>`:a.ap?`<a class="store" href="${APK+a.ap}" download>${DROID}Download APK</a>`:'<span class="soon">Coming soon</span>'}${a.pl?`<a class="ghost" href="${a.pl}" target="_blank" rel="noopener">Play in browser</a>`:''}`;
-const card=(a,home=1)=>`<article class="card${a.w?' wide':''}"${home?` id="game-${a.i}"`:''} data-g="${a.g}">${a.nw?'<span class="new">NEW</span>':''}<div class="shot">${(a.w?[1,2]:[0]).map(n=>`<img src="img/${n?`shots/${a.i}_${n}`:a.s}.webp" alt="${esc(a.n)} screenshot" loading="lazy">`).join('')}</div><div class="bd"><div class="nm"><img src="img/icon_${a.i}.webp" alt=""><div><h3><a class="open" href="${go(a.i)}">${esc(a.n)}</a></h3><div class="kind">${a.k}</div></div></div><p>${a.d}</p><span class="more">See screenshots & details →</span><div class="act">${btns(a)}</div></div></article>`;
+const card=(a,home=1)=>`<article class="card"${home?` id="game-${a.i}"`:''} data-g="${a.g}"><div class="shot"><img src="img/fg_${a.f}.webp" alt="" width="1024" height="500" loading="lazy"></div><div class="bd"><div class="nm"><img src="img/icon_${a.i}.webp" alt=""><div><h3><a class="open" href="${go(a.i)}">${esc(a.n)}</a></h3><div class="kind">${a.k}</div></div>${a.nw?'<span class="new">NEW</span>':''}</div><p>${a.d}</p><span class="more">See screenshots & details →</span><div class="act">${btns(a)}</div></div></article>`;
 $('#grid').innerHTML=games.map(g=>card(g)).join('');
 
 /* filters */
@@ -429,8 +419,7 @@ $('#feat').addEventListener('mouseenter',()=>clearInterval(timer));$('#feat').ad
 show(0);play();
 
 /* hero wall + ticker */
-const port=games.filter(g=>DT[g.i]&&!DT[g.i].shots[0].l);
-$('#wall').innerHTML=[0,1,2].map(c=>{const list=port.filter((_,i)=>i%3===c).map(g=>`<a href="${go(g.i)}" aria-label="${esc(g.n)}"><img src="img/shots/${DT[g.i].shots[c%2].f}.webp" alt="" width="420"></a>`).join('');return `<div class="col">${list}${list.replace(/<a /g,'<a tabindex="-1" aria-hidden="true" ')}</div>`}).join('');
+$('#wall').innerHTML=[0,1].map(c=>{const list=games.filter((_,i)=>i%2===c).map(g=>`<a href="${go(g.i)}" aria-label="${esc(g.n)}"><img src="img/fg_${g.f}.webp" alt="" width="1024" height="500"></a>`).join('');return `<div class="col">${list}${list.replace(/<a /g,'<a tabindex="-1" aria-hidden="true" ')}</div>`}).join('');
 const tick=games.map(g=>`<a href="${go(g.i)}"><img src="img/icon_${g.i}.webp" alt="" loading="lazy">${esc(g.n)}</a>`).join('');
 $('#ticker').innerHTML=tick+tick.replace(/<a /g,'<a tabindex="-1" aria-hidden="true" ');
 
@@ -446,7 +435,7 @@ const detail=g=>{const d=DT[g.i]||{shots:[],desc:g.d},sh=d.shots;
   const facts=[['Category',g.k.split(' · ')[0]],['Genre',(d.genres||[]).join(', ')||g.k.split(' · ')[1]],['Platform',d.plat||(g.ap?'Android':'iPhone · iPad')],['Size',mb(d.size)],['Age rating',d.age||'4+'],['Version',d.ver||'1.0'],['Released',d.date||''],['Price','Free'],['Ads','None']].filter(f=>f[1]);
   const banner=g.f?`<img class="dbanner" src="img/fg_${g.f}.webp" alt="${esc(g.n)} feature graphic">`:sh.length?`<img class="dbanner alt" src="img/shots/${(sh.find(x=>x.l)||sh[0]).f}.webp" alt="${esc(g.n)} screenshot">`:'';
   const big=g.as?`<a class="btn pri" href="${AS+g.as}" target="_blank" rel="noopener">${APPLE}Get it on the App Store</a>`:g.ap?`<a class="btn pri" href="${APK+g.ap}" download>${DROID}Download for Android</a>`:'<span class="btn sec" aria-disabled="true">Coming soon</span>';
-  const others=games.filter(x=>x!==g).sort((a,b)=>(b.g===g.g)-(a.g===g.g)).slice(0,4);
+  const others=games.filter(x=>x!==g).sort((a,b)=>(b.g===g.g)-(a.g===g.g)).slice(0,6);
   return `<section class="dtop"><div class="dbg" style="background-image:url(img/shots/${sh[0]?sh[0].f:''}.webp)"></div><div class="wrap">
   <a class="back" href="#game-${g.i}">← All games</a>
   <div class="dhead"><div><img class="dicon" src="img/icon_${g.i}.webp" alt="" width="120" height="120">${g.nw?'<span class="chip">New</span>':''}<h1>${esc(d.full||g.n)}</h1><p class="dsub">${esc(g.d)}</p>
