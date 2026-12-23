@@ -1,0 +1,34 @@
+# Every change to the site on main is copied to the `hostinger` branch,
+# which Hostinger deploys to sameertahir.online. APKs live only on that branch.
+name: Update sameertahir.online
+on:
+  push:
+    branches: [main]
+    paths: [index.html, 'img/**']
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency: sync-website
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          path: site
+      - uses: actions/checkout@v4
+        with:
+          ref: hostinger
+          path: live
+          filter: blob:none
+          sparse-checkout: img
+      - run: |
+          cp site/index.html live/index.html
+          rsync -a --delete site/img/ live/img/
+          cd live
+          git add -A index.html img
+          git diff --cached --quiet && { echo "Already up to date"; exit 0; }
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -qm "Sync site from main"
+          git push -q origin hostinger
