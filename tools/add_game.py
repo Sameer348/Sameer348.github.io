@@ -24,7 +24,7 @@ def description(text):
     for line in text.splitlines():
         if not on:
             on = bool(re.match(r"\W*(full )?description\b(?!.*\buse\b)", line, re.I))
-        elif re.match(r"#{1,4} |\*\*[^*]+:\*\*", line):
+        elif re.match(r"#{1,4} |\*\*[^*]+(:\*\*|\*\* +\()", line):
             break
         elif not line.startswith("```"):
             out.append(line)

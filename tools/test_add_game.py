@@ -4,7 +4,7 @@ PAGE = "const games=[\n {n:'A',i:'a_one'}\n];\nconst DT={\"a_one\":{}};\n"
 
 
 def test_description_stops_at_next_field():
-    for head, end in [("**Full description:**", "### Data safety"), ("**Full description (4000 max)**", "**Category:** x"), ("## Description", "## Next")]:
+    for head, end in [("**Full description:**", "### Data safety"), ("**Full description (4000 max)**", "**Category:** x"), ("## Description", "## Next"), ("**Full description (4000 max)**", "**Screenshot captions** (same order)")]:
         assert description(f"**Short description:** no\n{head}\n\nHello\n\n**Play your way**\n• x\n\n{end}\nno") == "Hello\n\n**Play your way**\n• x"
 
 
