@@ -350,7 +350,7 @@ const games=[
  {n:"Townloom",k:"Simulation · City builder",g:"casual",i:'townloom',f:"townloom",d:"Draw roads, build homes and factories, and grow a meadow into a living city that keeps working while you are away.",nw:1},
  {n:"Roomlore",k:"Puzzle · Match-3 makeover",g:"puzzle",i:'roomlore',f:"roomlore",d:"Solve 80 cosy match-3 puzzles and restore eight rooms of a forgotten old house. No timers, no lives to wait for.",nw:1},
  {n:"Ridgehopper",k:"Racing · Hill climb",g:"arcade",i:'ridgehopper',f:"ridgehopper",d:"Drive, hop and flip over the mountains to deliver the post. 15 hill races, 5 regions and 5 vehicles to upgrade.",nw:1},
- {n:"Torque Tumble",k:"Racing · 3D stunts",g:"arcade",i:'torque_tumble',f:"torque_tumble",d:"Hit ramps, ride loops and land your flips across thirty 3D stunt courses. Six cars to win, fully offline.",nw:1},
+ {n:"Torque Tumble",k:"Racing · 3D stunts",g:"arcade",i:'torque_tumble',f:"torque_tumble",d:"Hit ramps, ride loops and land your flips across thirty 3D stunt courses. Six cars to win, fully offline.",ap:'TorqueTumble-1.0.0.apk',pp:'https://sameer348.github.io/Torque-Tumble-Stunt-Car-Game/privacy.html',nw:1},
  {n:"Zarkoh",k:"Action · Battle royale",g:"arcade",i:'zarkoh',f:"zarkoh",d:"Thirty drop into a mountain valley and one walks out. Loot, drive and outrun the storm against smart bots, fully offline.",ap:'Zarkoh-1.0.0.apk',nw:1},
  {n:"Emberhook",k:"Action · Metroidvania",g:"arcade",i:'emberhook',f:"emberhook",d:"Swing by hookshot, slash and dash through one connected pixel world with 3 bosses, 19 rooms and 2 endings. Offline.",nw:1},
  {n:"Kitepaw",k:"Adventure · Platformer",g:"arcade",i:'kitepaw',f:"kitepaw",d:"A small red panda glides on a patched-up kite across four isles, 24 levels and four big bosses. Fully offline.",nw:1},
@@ -452,7 +452,7 @@ const detail=g=>{const d=DT[g.i]||{shots:[],desc:g.d},sh=d.shots;
   <div class="ctas">${big}${g.pl?`<a class="btn sec" href="${g.pl}" target="_blank" rel="noopener">Play in browser</a>`:''}</div></div>${banner}</div></div></section>
   ${sh.length?`<section class="band" style="padding-bottom:0"><div class="wrap"><h2 class="sh2">Screenshots</h2><div class="shots">${sh.map((x,i)=>`<button type="button" class="${x.l?'ls':''}" data-i="${i}" aria-label="Open screenshot ${i+1} of ${sh.length}"><img src="img/shots/${x.f}.webp" alt="${esc(g.n)} screenshot ${i+1}" loading="${i<3?'eager':'lazy'}"></button>`).join('')}</div></div></section>`:''}
   <section class="band"><div class="wrap dgrid"><article class="about"><h2 class="sh2">About this game</h2>${fmt(d.desc||g.d)}</article>
-  <aside class="facts" aria-label="Game details"><dl>${facts.map(f=>`<dt>${f[0]}</dt><dd>${esc(f[1])}</dd>`).join('')}</dl><div class="act">${btns(g)}</div></aside></div></section>
+  <aside class="facts" aria-label="Game details"><dl>${facts.map(f=>`<dt>${f[0]}</dt><dd>${esc(f[1])}</dd>`).join('')}</dl><div class="act">${btns(g)}${g.pp?`<a class="ghost" href="${g.pp}" target="_blank" rel="noopener">Privacy policy</a>`:''}</div></aside></div></section>
   <section class="band" style="padding-top:0"><div class="wrap"><h2 class="sh2">More games</h2><div class="grid">${others.map(o=>card(o,0)).join('')}</div></div></section>`;};
 const lb=$('#lb'),lbImg=lb.querySelector('img');
 const lbShow=n=>{const sh=DT[curG].shots;lbI=(n+sh.length)%sh.length;lbImg.src=`img/shots/${sh[lbI].f}.webp`;lbImg.alt=`Screenshot ${lbI+1}`;lb.querySelector('.ct').textContent=`${lbI+1} / ${sh.length}`;};
