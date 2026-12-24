@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Buy Almari</title>
+<meta name="description" content="Choose an Almari plan and pay in USDT on BNB Smart Chain (BEP20).">
+<link rel="icon" href="icon.png">
+<link rel="preload" href="heading.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<p class="notice" id="notice">Orders are not open yet. You can see the plans and write to us now.</p>
+<header class="top"><div class="wrap">
+<a class="brand" href="./"><img src="icon.png" alt="" width="32" height="32">Almari</a>
+<nav aria-label="Main"><a href="./#features">Features</a><a href="./#pricing">Pricing</a><a href="./#questions">Questions</a></nav>
+<a class="button" href="./#pricing">See plans</a>
+</div></header>
+<main id="main" class="wrap">
+<div class="text" style="padding-bottom:0"><h1>Buy Almari</h1></div>
+<noscript><p>This page needs JavaScript to work out the total. You can also order by writing to contact@sameertahir.online.</p></noscript>
+<form class="pay" id="order">
+<div>
+<fieldset><legend>Plan</legend>
+<label class="pick"><input type="radio" name="plan" value="starter"><b>Starter</b><span class="quiet">10 profiles</span></label>
+<label class="pick"><input type="radio" name="plan" value="pro" checked><b>Pro</b><span class="quiet">50 profiles</span></label>
+<label class="pick"><input type="radio" name="plan" value="business"><b>Business</b><span class="quiet">300 profiles</span></label>
+</fieldset>
+<fieldset><legend>How often you pay</legend>
+<label class="pick"><input type="radio" name="period" value="month"><b>Every month</b></label>
+<label class="pick"><input type="radio" name="period" value="year" checked><b>Every year</b><span class="quiet">2 months free</span></label>
+</fieldset>
+<div id="closed"><h2>Orders open soon</h2><p>Payments are not open yet, so please do not send anything. Write to us and we will tell you when this plan is ready.</p><p style="margin-top:1rem"><a class="button" id="ask" href="mailto:contact@sameertahir.online">Email us about this plan</a></p></div>
+<div id="open" hidden><h2>Pay</h2>
+<ol>
+<li>Send exactly <strong data-total></strong> USDT to this address on <strong>BNB Smart Chain (BEP20)</strong>. If your exchange takes a withdrawal fee, add it on top.
+<code class="address" id="wallet"></code><button class="button plain" type="button" id="copy">Copy address</button>
+<p class="warn" style="margin-top:.9rem">Use BEP20 only. USDT sent on another network, such as TRC20 or ERC20, can be lost. Payments cannot be reversed.</p></li>
+<li>Tell us which payment is yours.
+<label class="field" for="email">Email for your licence key</label><input type="email" id="email" autocomplete="email" required>
+<label class="field" for="hash">Transaction ID (starts with 0x)</label><input type="text" id="hash" spellcheck="false" autocomplete="off" required pattern="\s*0x[0-9a-fA-F]{64}\s*" title="0x followed by 64 letters and numbers">
+<p style="margin-top:1rem"><button class="button">Send order by email</button></p>
+<p class="quiet" id="sent" role="status" style="margin-top:.75rem">This opens your email app with the order filled in. Your order reaches us only when you press send there.</p></li>
+<li>We check the payment and email your licence key and the download.</li>
+</ol></div>
+</div>
+<aside class="sum" aria-live="polite"><h2>Your order</h2><p id="what"></p><p class="price"><span data-total style="font:inherit;color:inherit"></span> <span>USDT</span></p><p class="quiet">1 USDT is counted as 1 US dollar. By ordering you accept the <a href="terms.html">terms</a>.</p></aside>
+</form>
+</main>
+<footer><div class="wrap"><a href="./">Almari</a><a href="buy.html">Buy</a><a href="terms.html">Terms</a><a href="privacy.html">Privacy policy</a><a href="mailto:contact@sameertahir.online">contact@sameertahir.online</a></div></footer>
+<script src="shop.js"></script>
+</body>
+</html>
