@@ -50,6 +50,8 @@ section .wrap > p { max-width: 42rem; margin-top: 1rem; color: var(--quiet); }
 .facts dd { margin: .6rem 0 0; color: var(--quiet); }
 .split { display: grid; grid-template-columns: 1fr minmax(0, 25rem); gap: clamp(2rem, 6vw, 5rem); align-items: center; }
 .split img { border: 1px solid var(--line); border-radius: 12px; width: 100%; }
+.get { margin: 1.75rem 0; }
+.faq .steps { margin: .5rem 0 1.5rem 1rem; gap: .5rem; }
 .steps { padding-left: 1.4rem; margin: 1.75rem 0 0; display: grid; gap: 1rem; }
 .steps li::marker { font-weight: 700; color: var(--accent); }
 
