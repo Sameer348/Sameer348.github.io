@@ -56,7 +56,7 @@ if (order) {
     event.preventDefault();
     if (!open) return;
     const { text, total } = chosen();
-    location.href = mailto(`Order: ${text}`, `Plan: ${text}\nPaid: ${total} USDT (BEP20)\nTransaction ID: ${$('#hash').value.trim()}\nSend the licence key to: ${$('#email').value.trim()}`);
+    location.href = mailto(`Order: ${text}`, `Plan: ${text}\nPaid: ${total} USDT (BEP20)\nTransaction ID: ${$('#hash').value.trim()}\nSend the licence key to: ${$('#email').value.trim()}\nName for the invoice: ${$('#buyer').value.trim()}\nCountry: ${$('#country').value.trim()}`);
     $('#sent').textContent = `If your email app did not open, send the plan, transaction ID and your email address to ${MAIL}.`;
   });
   show();

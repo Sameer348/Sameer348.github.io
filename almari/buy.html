@@ -40,10 +40,12 @@
 <p class="quiet" style="margin-top:.75rem">Only have a card? Buy USDT with it at a crypto exchange that serves your country, then send it from there to this address.</p></li>
 <li>Tell us which payment is yours.
 <label class="field" for="email">Email for your licence key</label><input type="email" id="email" autocomplete="email" required>
+<label class="field" for="buyer">Your name or company, for the invoice</label><input type="text" id="buyer" autocomplete="name" maxlength="120" required pattern=".*\S.*">
+<label class="field" for="country">Country</label><input type="text" id="country" autocomplete="country-name" maxlength="60" required pattern=".*\S.*">
 <label class="field" for="hash">Transaction ID (starts with 0x)</label><input type="text" id="hash" spellcheck="false" autocomplete="off" required pattern="\s*0x[0-9a-fA-F]{64}\s*" title="0x followed by 64 letters and numbers">
 <p style="margin-top:1rem"><button class="button">Send order by email</button></p>
 <p class="quiet" id="sent" role="status" style="margin-top:.75rem">This opens your email app with the order filled in. Your order reaches us only when you press send there.</p></li>
-<li>We check the payment and email your licence key. In Almari, open Plan and enter your email and the key.</li>
+<li>We check the payment and email your licence key and a PDF invoice. In Almari, open Plan and enter your email and the key.</li>
 </ol></div>
 </div>
 <aside class="sum" aria-live="polite"><h2>Your order</h2><p id="what"></p><p class="price"><span data-total style="font:inherit;color:inherit"></span> <span>USDT</span></p><p class="quiet">1 USDT is counted as 1 US dollar. By ordering you accept the <a href="terms.html">terms</a>.</p></aside>
