@@ -1,5 +1,5 @@
 // The wallet that receives payments, on BNB Smart Chain (BEP20). Orders stay closed while it is empty.
-const WALLET = '';
+const WALLET = '0x337793e54403f3bf74126db61adae5d38871f710';
 const MAIL = 'contact@sameertahir.online';
 const PLANS = { starter: ['Starter', 10, 7, 70], pro: ['Pro', 50, 19, 190], business: ['Business', 300, 39, 390] };
 const $ = (query) => document.querySelector(query);
