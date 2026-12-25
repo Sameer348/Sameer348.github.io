@@ -6,7 +6,7 @@ python3 tools/add_game.py --id dead_throttle --name "Dead Throttle" \
   --short "One or two sentences for the card." --platform "Android" \
   --icon store/play_icon_512.png --banner store/feature_graphic_1024x500.png \
   --listing store/STORE_LISTING.md --shots store/screenshots/iphone/*.png \
-  [--appstore 1234567890] [--apk Game-1.0.0.apk]
+  [--appstore 1234567890] [--play com.package.name] [--apk Game-1.0.0.apk]
 Needs Pillow. Commit and push main afterwards; the website updates itself.
 """
 import argparse, json, re
@@ -54,6 +54,7 @@ def main():
     p.add_argument("--shots", required=True, nargs="+")
     p.add_argument("--platform", default="Android")
     p.add_argument("--appstore")
+    p.add_argument("--play")
     p.add_argument("--apk")
     a = p.parse_args()
     if not re.fullmatch(r"[a-z_]+", a.id):
@@ -65,6 +66,7 @@ def main():
     shots = [Image.open(f).convert("RGB") for f in a.shots[:8]]
     entry = dict(n=a.name, k=a.kind, g=a.genre, i=a.id, f=a.id, d=a.short)
     if a.appstore: entry["as"] = a.appstore
+    if a.play: entry["gp"] = a.play
     if a.apk: entry["ap"] = a.apk
     entry["nw"] = 1
     details = dict(full=a.full, desc=desc, plat=a.platform,
