@@ -26,7 +26,10 @@ def description(text):
             on = bool(re.match(r"\W*(full )?description\b(?!.*\buse\b)", line, re.I))
         elif re.match(r"#{1,4} |\*\*[^*]+(:\*\*|\*\* +\()", line):
             break
-        elif not line.startswith("```"):
+        elif line.startswith("```"):
+            if any(out):  # closing fence of a fenced description
+                break
+        else:
             out.append(line)
     return "\n".join(out).strip()
 
