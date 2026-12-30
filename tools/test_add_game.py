@@ -17,6 +17,11 @@ def test_add_entry_goes_first_and_escapes():
     assert out.index("i:'b'") < out.index("i:'a_one'") and "</script>" not in out and '"b":' in out
 
 
+def test_app_goes_into_apps_only():
+    out = add_entry("const apps=[\n];\n" + PAGE, dict(i="b", tg=["No ads"]), {}, "apps")
+    assert out.index("i:'b'") < out.index("const games") and 'tg:["No ads"]' in out
+
+
 def test_duplicate_is_refused():
     try:
         add_entry(PAGE, dict(i="a_one"), {})

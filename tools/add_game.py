@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Add a game to the portfolio: card, own page, screenshots, banner and icon.
+"""Add a game (or an app) to the portfolio: card, own page, screenshots, banner and icon.
 
 python3 tools/add_game.py --id dead_throttle --name "Dead Throttle" \
   --full "Dead Throttle: Zombie Car Game" --kind "Racing · Zombies" --genre arcade \
@@ -7,6 +7,9 @@ python3 tools/add_game.py --id dead_throttle --name "Dead Throttle" \
   --icon store/play_icon_512.png --banner store/feature_graphic_1024x500.png \
   --listing store/STORE_LISTING.md --shots store/screenshots/iphone/*.png \
   [--appstore 1234567890] [--play com.package.name] [--apk Game-1.0.0.apk]
+Apps go on their own page: add --app, use an app --genre (work study life create phone),
+--tags "No ads" "Offline" (true claims only), --price Free and optionally
+--site URL --site-label "Download".
 Needs Pillow. Commit and push main afterwards; the website updates itself.
 """
 import argparse, json, re
@@ -16,6 +19,7 @@ from PIL import Image
 ROOT = Path(__file__).resolve().parent.parent
 PAGE, IMG = ROOT / "index.html", ROOT / "img"
 GENRES = ["puzzle", "arcade", "board", "music", "kids", "casual"]
+APP_GENRES = ["work", "study", "life", "create", "phone"]
 
 
 def description(text):
@@ -34,13 +38,14 @@ def description(text):
     return "\n".join(out).strip()
 
 
-def add_entry(page, entry, details):
-    """Return the page with the game first in `games` and its details in `DT`."""
+def add_entry(page, entry, details, into="games"):
+    """Return the page with the entry first in `games` or `apps` and its details in `DT`."""
     if f"i:'{entry['i']}'" in page:
         raise SystemExit(f"{entry['i']} is already in the portfolio")
     js = lambda v: str(v) if isinstance(v, int) else json.dumps(v, ensure_ascii=False).replace("</", "<\\/")
     row = " {" + ",".join(f"{k}:" + (f"'{v}'" if k == "i" else js(v)) for k, v in entry.items()) + "},\n"
-    start = page.index("const games=[\n") + len("const games=[\n")
+    head = f"const {into}=[\n"
+    start = page.index(head) + len(head)
     page = page[:start] + row + page[start:]
     m = re.search(r"^const DT=(\{.*\});$", page, re.M)
     data = json.loads(m[1])
@@ -53,13 +58,20 @@ def main():
     p = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     for a in "id name full kind short icon banner listing".split():
         p.add_argument("--" + a, required=True)
-    p.add_argument("--genre", required=True, choices=GENRES)
+    p.add_argument("--genre", required=True, choices=GENRES + APP_GENRES)
+    p.add_argument("--app", action="store_true")
+    p.add_argument("--tags", nargs="*", default=[])
+    p.add_argument("--price", default="Free")
+    p.add_argument("--site")
+    p.add_argument("--site-label")
     p.add_argument("--shots", required=True, nargs="+")
     p.add_argument("--platform", default="Android")
     p.add_argument("--appstore")
     p.add_argument("--play")
     p.add_argument("--apk")
     a = p.parse_args()
+    if a.genre not in (APP_GENRES if a.app else GENRES):
+        p.error("that --genre belongs to the other list (see --app)")
     if not re.fullmatch(r"[a-z_]+", a.id):
         p.error("--id may only use a-z and _")
     desc = description(Path(a.listing).read_text())
@@ -71,10 +83,15 @@ def main():
     if a.appstore: entry["as"] = a.appstore
     if a.play: entry["gp"] = a.play
     if a.apk: entry["ap"] = a.apk
-    entry["nw"] = 1
+    if a.app:
+        entry |= dict(tg=a.tags, pr=a.price)
+        if a.site: entry["ws"] = a.site
+        if a.site_label: entry["wl"] = a.site_label
+    else:
+        entry["nw"] = 1
     details = dict(full=a.full, desc=desc, plat=a.platform,
                    shots=[{"f": f"{a.id}_{n}", "l": int(s.width > s.height)} for n, s in enumerate(shots, 1)])
-    page = add_entry(PAGE.read_text(), entry, details)  # fails before any file is written
+    page = add_entry(PAGE.read_text(), entry, details, "apps" if a.app else "games")  # fails before any file is written
 
     for n, s in enumerate(shots, 1):
         s.thumbnail((840, 840) if s.width > s.height else (420, 1000), Image.LANCZOS)

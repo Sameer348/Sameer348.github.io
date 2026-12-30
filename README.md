@@ -8,3 +8,7 @@
 - **A game went live on Google Play:** add `gp:'<package name>'`; it replaces the APK button.
 - **APK downloads** sit in `apk/` on the `hostinger` branch only. Put the file there, then set `ap:'<file name>'`.
 - Never edit `index.html` or `img/` on the `hostinger` branch: the next sync overwrites them.
+
+## Apps
+
+Apps live on their own page, `#/apps`, never among the games. Add one with `python3 tools/add_game.py --app ...`; the options are explained at the top of that file.
